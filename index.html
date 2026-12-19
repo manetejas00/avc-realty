@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AVC Realty & Developers — single property listing with photographs, floor plan, dimensions, amenities and enquiry route. Demonstration page with fictional listing data.">
+  <meta name="theme-color" content="#F6F3EE">
+  <title>Residence 4B, The Arbour (Demo Listing) | AVC Realty & Developers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;0,9..40,900;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/logo-on-light.jpeg" type="image/jpeg">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('avc-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = stored === 'dark' || stored === 'light' ? stored : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) { /* ignore */ }
+    })();
+  </script>
+</head>
+<body>
+  <!-- Demo disclosure: required because no approved listing content was supplied -->
+  <div class="demo-banner" role="status">
+    <div class="container demo-banner__inner">
+      <span class="demo-banner__tag">DEMO CONTENT</span>
+      <p class="demo-banner__text">This page shows <strong>fictional sample listing data</strong> for layout demonstration. Names, address, photos, price, availability, dimensions and amenities are <strong>not approved listing facts</strong>. Replace every field with verified content before publishing. See <code>README.md</code> for missing inputs.</p>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to listing details</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#overview" aria-label="AVC Realty & Developers home">
+        <img class="brand__logo" src="assets/logo-on-light.jpeg" data-logo-light="assets/logo-on-light.jpeg" data-logo-dark="assets/logo-on-dark.jpeg" alt="AVC Realty & Developers" width="240" height="96">
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a class="site-nav__link" href="#photographs">Photographs</a>
+        <a class="site-nav__link" href="#floor-plan">Floor plan</a>
+        <a class="site-nav__link" href="#facts">Dimensions &amp; amenities</a>
+        <button class="theme-toggle" type="button" id="theme-toggle" aria-pressed="false" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <span class="theme-toggle__icon" aria-hidden="true">
+            <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 1 0 9.8 9.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.55 1.55M17.55 17.55l1.55 1.55M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.55-1.55M17.55 6.45l1.55-1.55" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </span>
+          <span class="theme-toggle__text" id="theme-toggle-text">Dark mode</span>
+        </button>
+        <a class="site-nav__link site-nav__link--cta" href="#enquire">Enquire</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- OVERVIEW / HERO -->
+    <section class="hero" id="overview" aria-labelledby="listing-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">
+            <span class="eyebrow__line" aria-hidden="true"></span>
+            <span>Single property listing</span>
+          </p>
+
+          <h1 class="hero__title" id="listing-title">
+            <span class="hero__title-top">Residence 4B,</span>
+            <span class="hero__title-bottom">The Arbour.</span>
+          </h1>
+
+          <p class="hero__lead">
+            A sample listing layout for AVC Realty &amp; Developers. The address, photographs, measurements, price and availability below are <strong>fictional demonstration data</strong> and must be replaced with approved listing information.
+          </p>
+
+          <div class="hero__address-block">
+            <p class="meta-label">Address (sample / fictional)</p>
+            <p class="hero__address">
+              14 Arbour Lane, Yerwada,<br>
+              Pune, Maharashtra 411006, India
+            </p>
+            <p class="meta-note">Replace with the approved postal address for the actual listing.</p>
+          </div>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#enquire">
+              Request details
+              <svg class="btn__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#floor-plan">
+              See floor plan
+            </a>
+          </div>
+
+          <p class="hero__micro">No customer quotes, rankings or unverified claims are shown on this page.</p>
+        </div>
+
+        <div class="hero__media">
+          <div class="hero__media-frame">
+            <p class="hero__media-tag">
+              <span class="hero__media-tag-dot" aria-hidden="true"></span>
+              <span id="hero-room-label">Living room</span>
+              <span class="hero__media-tag-sep" aria-hidden="true">/</span>
+              <span id="hero-room-dim" class="hero__media-tag-dim">5.5 m × 4.2 m (demo)</span>
+            </p>
+            <figure class="hero__figure">
+              <img
+                id="hero-image"
+                class="hero__image"
+                src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&h=900&fit=crop&q=80&auto=format"
+                alt="Living room: a bright seating area with sofa and large windows (sample photograph, not the actual listing)"
+                width="1200"
+                height="900"
+                fetchpriority="high"
+                decoding="async">
+              <figcaption class="hero__figcaption" id="hero-caption">
+                <span class="hero__figcaption-label">Photo 1 of 5 — Living room</span>
+                <span class="hero__figcaption-note">Sample photograph (Unsplash). Replace with an approved photo of the actual listing.</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+
+      <!-- KEY FACTS STRIP (readable facts near top) -->
+      <div class="container">
+        <div class="facts-strip" aria-label="Key listing facts">
+          <div class="fact">
+            <p class="fact__label">Availability</p>
+            <p class="fact__value">
+              <span class="status-pill status-pill--provisional">
+                <span class="status-pill__dot" aria-hidden="true"></span>
+                Provisional
+              </span>
+            </p>
+            <p class="fact__note">Subject to owner confirmation. Not a guaranteed offer. (Demo)</p>
+          </div>
+          <div class="fact">
+            <p class="fact__label">Price</p>
+            <p class="fact__value fact__value--price">Price on request</p>
+            <p class="fact__note">No price invented. See price conditions below. (Demo)</p>
+          </div>
+          <div class="fact">
+            <p class="fact__label">Carpet area (demo)</p>
+            <p class="fact__value">112 sq m <span class="fact__unit">(1,206 sq ft)</span></p>
+            <p class="fact__note">Measurement basis to be confirmed (RERA carpet area / other). (Demo)</p>
+          </div>
+          <div class="fact">
+            <p class="fact__label">Configuration</p>
+            <p class="fact__value">3 bed · 2 bath · 1 car</p>
+            <p class="fact__note">Layout as per sample floor plan. Verify on site. (Demo)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- PHOTOGRAPHS + FLOOR PLAN (connected) -->
+    <section class="section section--photos" id="photographs" aria-labelledby="photographs-heading">
+      <div class="container">
+        <div class="section-heading section-heading--row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span><span>The space</span></p>
+            <h2 class="section-heading__title" id="photographs-heading">Photographs <span class="section-heading__amp">&amp;</span> floor plan.</h2>
+          </div>
+          <p class="section-heading__lede">Select a room to view its photograph and highlight it on the floor plan. Room labels and dimensions match across the gallery, captions and plan. <span class="inline-demo-label">Sample data</span></p>
+        </div>
+
+        <div class="gallery-plan">
+          <!-- GALLERY COLUMN -->
+          <div class="gallery" aria-label="Photo gallery">
+            <div class="gallery__main">
+              <div class="gallery__main-media">
+                <img
+                  id="gallery-image"
+                  class="gallery__image"
+                  src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&h=900&fit=crop&q=80&auto=format"
+                  alt="Living room: a bright seating area with sofa and large windows (sample photograph, not the actual listing)"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                  decoding="async">
+                <div class="gallery__main-overlay">
+                  <p class="gallery__counter" id="gallery-counter"><span class="gallery__counter-now">01</span> / 05</p>
+                  <p class="gallery__room-tag" id="gallery-room-tag">Living room</p>
+                </div>
+              </div>
+
+              <div class="gallery__caption-bar">
+                <div class="gallery__caption-text">
+                  <p class="meta-label">Selected room</p>
+                  <p class="gallery__caption-title" id="gallery-caption-title">Living room</p>
+                  <p class="gallery__caption-dim" id="gallery-caption-dim">5.5 m × 4.2 m <span class="muted">(18.0 ft × 13.8 ft) — demo measurement</span></p>
+                  <p class="gallery__caption-note" id="gallery-caption-note">Sample photograph. Replace with approved photo of the actual living room.</p>
+                </div>
+                <div class="gallery__controls">
+                  <button class="icon-btn" type="button" id="gallery-prev" aria-label="Previous photograph">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M19 12H5m6-5-5 5 5 5" stroke="currentColor" stroke-width="1.5"/></svg>
+                  </button>
+                  <button class="icon-btn" type="button" id="gallery-next" aria-label="Next photograph">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="gallery__thumbs" aria-label="Choose a room photograph" role="list">
+              <button class="thumb is-active" type="button" role="listitem"
+                data-index="0"
+                data-room="living"
+                data-label="Living room"
+                data-dim="5.5 m × 4.2 m"
+                data-dim-alt="(18.0 ft × 13.8 ft) — demo measurement"
+                data-note="Sample photograph. Replace with approved photo of the actual living room."
+                data-src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&h=900&fit=crop&q=80&auto=format"
+                data-alt="Living room: a bright seating area with sofa and large windows (sample photograph, not the actual listing)"
+                aria-pressed="true"
+                aria-label="Show Living room photograph">
+                <img class="thumb__img" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=300&h=220&fit=crop&q=70&auto=format" alt="" width="300" height="220" loading="lazy" decoding="async">
+                <span class="thumb__label">Living room</span>
+                <span class="thumb__dim">5.5 × 4.2 m</span>
+              </button>
+
+              <button class="thumb" type="button" role="listitem"
+                data-index="1"
+                data-room="kitchen"
+                data-label="Kitchen / dining"
+                data-dim="4.2 m × 3.1 m"
+                data-dim-alt="(13.8 ft × 10.2 ft) — demo measurement"
+                data-note="Sample photograph. Replace with approved photo of the actual kitchen / dining area."
+                data-src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1200&h=900&fit=crop&q=80&auto=format"
+                data-alt="Kitchen and dining: modern kitchen with island and dining table (sample photograph, not the actual listing)"
+                aria-pressed="false"
+                aria-label="Show Kitchen / dining photograph">
+                <img class="thumb__img" src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=300&h=220&fit=crop&q=70&auto=format" alt="" width="300" height="220" loading="lazy" decoding="async">
+                <span class="thumb__label">Kitchen / dining</span>
+                <span class="thumb__dim">4.2 × 3.1 m</span>
+              </button>
+
+              <button class="thumb" type="button" role="listitem"
+                data-index="2"
+                data-room="bed1"
+                data-label="Bedroom 1 (primary)"
+                data-dim="4.0 m × 3.5 m"
+                data-dim-alt="(13.1 ft × 11.5 ft) — demo measurement"
+                data-note="Sample photograph. Replace with approved photo of the actual primary bedroom."
+                data-src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=1200&h=900&fit=crop&q=80&auto=format"
+                data-alt="Primary bedroom: bed with neutral bedding and natural light (sample photograph, not the actual listing)"
+                aria-pressed="false"
+                aria-label="Show Bedroom 1 (primary) photograph">
+                <img class="thumb__img" src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=300&h=220&fit=crop&q=70&auto=format" alt="" width="300" height="220" loading="lazy" decoding="async">
+                <span class="thumb__label">Bedroom 1 (primary)</span>
+                <span class="thumb__dim">4.0 × 3.5 m</span>
+              </button>
+
+              <button class="thumb" type="button" role="listitem"
+                data-index="3"
+                data-room="bed2"
+                data-label="Bedroom 2"
+                data-dim="3.4 m × 3.0 m"
+                data-dim-alt="(11.2 ft × 9.8 ft) — demo measurement"
+                data-note="Sample photograph. Replace with approved photo of the actual bedroom 2."
+                data-src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=1200&h=900&fit=crop&q=80&auto=format"
+                data-alt="Bedroom 2: a calm bedroom with side table and lamp (sample photograph, not the actual listing)"
+                aria-pressed="false"
+                aria-label="Show Bedroom 2 photograph">
+                <img class="thumb__img" src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=300&h=220&fit=crop&q=70&auto=format" alt="" width="300" height="220" loading="lazy" decoding="async">
+                <span class="thumb__label">Bedroom 2</span>
+                <span class="thumb__dim">3.4 × 3.0 m</span>
+              </button>
+
+              <button class="thumb" type="button" role="listitem"
+                data-index="4"
+                data-room="bath"
+                data-label="Bathroom (common)"
+                data-dim="2.4 m × 1.8 m"
+                data-dim-alt="(7.9 ft × 5.9 ft) — demo measurement"
+                data-note="Sample photograph. Replace with approved photo of the actual bathroom."
+                data-src="https://images.unsplash.com/photo-1620626011761-996317b8d101?w=1200&h=900&fit=crop&q=70&auto=format"
+                data-alt="Bathroom: clean bathroom with walk-in shower (sample photograph, not the actual listing)"
+                aria-pressed="false"
+                aria-label="Show Bathroom (common) photograph">
+                <img class="thumb__img" src="https://images.unsplash.com/photo-1620626011761-996317b8d101?w=300&h=220&fit=crop&q=70&auto=format" alt="" width="300" height="220" loading="lazy" decoding="async">
+                <span class="thumb__label">Bathroom (common)</span>
+                <span class="thumb__dim">2.4 × 1.8 m</span>
+              </button>
+            </div>
+            <p class="gallery__disclaimer"><span class="disclaimer-mark" aria-hidden="true">!</span> Photographs are <strong>sample images</strong> (Unsplash) for demonstration only. They do not depict the actual listing. Replace with approved listing photography.</p>
+          </div>
+          <!-- FLOOR PLAN COLUMN -->
+          <div class="plan" id="floor-plan" aria-label="Floor plan">
+            <div class="plan__header">
+              <div>
+                <p class="meta-label">Floor plan (sample)</p>
+                <h3 class="plan__title">Level 4 — Residence 4B</h3>
+              </div>
+              <p class="plan__badge" aria-label="Plan status: illustrative demo">Illustrative demo</p>
+            </div>
+
+            <p class="plan__instruction">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false" style="vertical-align:-2px"><path d="M12 5v14m0 0 4-4m-4 4-4-4" stroke="currentColor" stroke-width="1.5"/></svg>
+              Select a room on the plan or in the gallery. The highlighted room, label and dimension stay in sync.
+            </p>
+
+            <div class="plan__canvas-wrap">
+              <svg class="plan__svg" id="floorplan-svg" viewBox="0 0 800 540" role="img" aria-labelledby="plan-svg-title plan-svg-desc">
+                <title id="plan-svg-title">Sample floor plan for Residence 4B</title>
+                <desc id="plan-svg-desc">A simplified illustrative floor plan showing living room, kitchen dining, primary bedroom, bedroom 2, two bathrooms, balcony and entry. Rooms are selectable. Dimensions shown are demo values in metres and must be verified.</desc>
+
+                <!-- outer walls -->
+                <rect x="30" y="30" width="740" height="480" fill="#FBF8F2" stroke="#111111" stroke-width="4"/>
+                <!-- inner structure -->
+                <line x1="340" y1="30" x2="340" y2="360" stroke="#111111" stroke-width="3"/>
+                <line x1="340" y1="360" x2="340" y2="510" stroke="#111111" stroke-width="3"/>
+                <line x1="560" y1="30" x2="560" y2="310" stroke="#111111" stroke-width="3"/>
+                <line x1="30" y1="360" x2="340" y2="360" stroke="#111111" stroke-width="3"/>
+                <line x1="560" y1="310" x2="770" y2="310" stroke="#111111" stroke-width="3"/>
+                <line x1="560" y1="310" x2="560" y2="510" stroke="#111111" stroke-width="3"/>
+                <line x1="340" y1="360" x2="430" y2="360" stroke="#111111" stroke-width="3"/>
+                <line x1="430" y1="360" x2="430" y2="510" stroke="#111111" stroke-width="3"/>
+                <!-- balcony divider -->
+                <line x1="30" y1="150" x2="340" y2="150" stroke="#111111" stroke-width="2" stroke-dasharray="6 4"/>
+                <text x="185" y="118" text-anchor="middle" class="plan__label plan__label--small">BALCONY</text>
+                <text x="185" y="136" text-anchor="middle" class="plan__dim">3.0 m × 1.6 m</text>
+
+                <!-- entry -->
+                <text x="472" y="474" text-anchor="middle" class="plan__label plan__label--small">ENTRY</text>
+                <path d="M430 470 L430 430" stroke="#111111" stroke-width="2" fill="none"/>
+                <path d="M430 470 Q470 470 470 430" stroke="#111111" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+
+                <!-- ROOM: LIVING (clickable) -->
+                <g class="plan-room is-active" data-room="living" tabindex="0" role="button" aria-pressed="true" aria-label="Highlight Living room, 5.5 metres by 4.2 metres">
+                  <rect class="plan-room__hit" x="34" y="154" width="302" height="202" fill="transparent"/>
+                  <rect class="plan-room__fill" x="34" y="154" width="302" height="202" fill="#F4D000" fill-opacity="0.18" stroke="transparent" stroke-width="2"/>
+                  <text x="185" y="248" text-anchor="middle" class="plan__label">LIVING ROOM</text>
+                  <text x="185" y="272" text-anchor="middle" class="plan__dim">5.5 m × 4.2 m</text>
+                  <text x="185" y="292" text-anchor="middle" class="plan__dim plan__dim--alt">(18.0 × 13.8 ft)</text>
+                </g>
+
+                <!-- ROOM: KITCHEN / DINING -->
+                <g class="plan-room" data-room="kitchen" tabindex="0" role="button" aria-pressed="false" aria-label="Highlight Kitchen / dining, 4.2 metres by 3.1 metres">
+                  <rect class="plan-room__hit" x="34" y="364" width="302" height="142" fill="transparent"/>
+                  <rect class="plan-room__fill" x="34" y="364" width="302" height="142" fill="#F4D000" fill-opacity="0" stroke="transparent" stroke-width="2"/>
+                  <text x="185" y="430" text-anchor="middle" class="plan__label">KITCHEN / DINING</text>
+                  <text x="185" y="454" text-anchor="middle" class="plan__dim">4.2 m × 3.1 m</text>
+                  <text x="185" y="474" text-anchor="middle" class="plan__dim plan__dim--alt">(13.8 × 10.2 ft)</text>
+                </g>
+
+                <!-- ROOM: BEDROOM 1 PRIMARY -->
+                <g class="plan-room" data-room="bed1" tabindex="0" role="button" aria-pressed="false" aria-label="Highlight Bedroom 1 primary, 4.0 metres by 3.5 metres">
+                  <rect class="plan-room__hit" x="344" y="34" width="212" height="276" fill="transparent"/>
+                  <rect class="plan-room__fill" x="344" y="34" width="212" height="276" fill="#F4D000" fill-opacity="0" stroke="transparent" stroke-width="2"/>
+                  <text x="450" y="160" text-anchor="middle" class="plan__label">BEDROOM 1</text>
+                  <text x="450" y="182" text-anchor="middle" class="plan__label plan__label--small">(PRIMARY)</text>
+                  <text x="450" y="208" text-anchor="middle" class="plan__dim">4.0 m × 3.5 m</text>
+                  <text x="450" y="228" text-anchor="middle" class="plan__dim plan__dim--alt">(13.1 × 11.5 ft)</text>
+                </g>
+
+                <!-- ROOM: BEDROOM 2 -->
+                <g class="plan-room" data-room="bed2" tabindex="0" role="button" aria-pressed="false" aria-label="Highlight Bedroom 2, 3.4 metres by 3.0 metres">
+                  <rect class="plan-room__hit" x="564" y="34" width="202" height="272" fill="transparent"/>
+                  <rect class="plan-room__fill" x="564" y="34" width="202" height="272" fill="#F4D000" fill-opacity="0" stroke="transparent" stroke-width="2"/>
+                  <text x="665" y="165" text-anchor="middle" class="plan__label">BEDROOM 2</text>
+                  <text x="665" y="192" text-anchor="middle" class="plan__dim">3.4 m × 3.0 m</text>
+                  <text x="665" y="212" text-anchor="middle" class="plan__dim plan__dim--alt">(11.2 × 9.8 ft)</text>
+                </g>
+
+                <!-- ROOM: BATHROOM (common) -->
+                <g class="plan-room" data-room="bath" tabindex="0" role="button" aria-pressed="false" aria-label="Highlight Bathroom common, 2.4 metres by 1.8 metres">
+                  <rect class="plan-room__hit" x="564" y="314" width="202" height="192" fill="transparent"/>
+                  <rect class="plan-room__fill" x="564" y="314" width="202" height="192" fill="#F4D000" fill-opacity="0" stroke="transparent" stroke-width="2"/>
+                  <text x="665" y="400" text-anchor="middle" class="plan__label">BATHROOM</text>
+                  <text x="665" y="422" text-anchor="middle" class="plan__label plan__label--small">(COMMON)</text>
+                  <text x="665" y="448" text-anchor="middle" class="plan__dim">2.4 m × 1.8 m</text>
+                  <text x="665" y="468" text-anchor="middle" class="plan__dim plan__dim--alt">(7.9 × 5.9 ft)</text>
+                </g>
+
+                <!-- ensuite label (not a gallery room, but labelled for honesty) -->
+                <text x="387" y="410" text-anchor="middle" class="plan__label plan__label--small">ENSUITE</text>
+                <text x="387" y="430" text-anchor="middle" class="plan__dim">2.2 m × 1.5 m</text>
+                <text x="387" y="446" text-anchor="middle" class="plan__dim plan__dim--alt">(not photographed)</text>
+
+                <!-- dimension ticks (simple) -->
+                <line x1="34" y1="530" x2="336" y2="530" stroke="#111111" stroke-width="1"/>
+                <line x1="34" y1="524" x2="34" y2="536" stroke="#111111" stroke-width="1"/>
+                <line x1="336" y1="524" x2="336" y2="536" stroke="#111111" stroke-width="1"/>
+                <text x="185" y="526" text-anchor="middle" class="plan__dim" style="font-size:11px">5.5 m (living width) — demo</text>
+              </svg>
+            </div>
+
+            <div class="plan__legend">
+              <p class="plan__legend-item"><span class="plan__swatch plan__swatch--active" aria-hidden="true"></span> Selected room</p>
+              <p class="plan__legend-item"><span class="plan__swatch" aria-hidden="true"></span> Other labelled room</p>
+              <p class="plan__legend-item"><span class="plan__swatch plan__swatch--muted" aria-hidden="true"></span> Area not shown in gallery</p>
+            </div>
+
+            <p class="plan__disclaimer"><span class="disclaimer-mark" aria-hidden="true">!</span> Floor plan is <strong>illustrative only</strong> (not to scale). Room labels and dimensions are <strong>fictional demo values</strong>. Provide an approved plan with verified measurements before publishing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- DIMENSIONS & AMENITIES -->
+    <section class="section section--facts" id="facts" aria-labelledby="facts-heading">
+      <div class="container">
+        <div class="section-heading section-heading--row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span><span>Property facts</span></p>
+            <h2 class="section-heading__title" id="facts-heading">Dimensions <span class="section-heading__amp">&amp;</span> amenities.</h2>
+          </div>
+          <p class="section-heading__lede">Readable facts for comparison. Measurements show units in metres and feet. All values below are <span class="inline-demo-label">fictional demo data</span> and must be verified against approved records.</p>
+        </div>
+
+        <div class="facts-layout">
+          <!-- DIMENSIONS TABLE -->
+          <div class="facts-card facts-card--dimensions">
+            <div class="facts-card__header">
+              <h3 class="facts-card__title">Room dimensions</h3>
+              <p class="facts-card__meta">Unit: metres (feet in brackets)</p>
+            </div>
+            <div class="table-wrap" tabindex="0" role="region" aria-label="Room dimensions table, scroll horizontally if needed">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Room (matches plan &amp; gallery)</th>
+                    <th scope="col">Dimension (metric)</th>
+                    <th scope="col">Dimension (imperial)</th>
+                    <th scope="col">Shown in gallery</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-room-row="living">
+                    <th scope="row"><span class="room-dot" aria-hidden="true"></span>Living room</th>
+                    <td>5.5 m × 4.2 m</td>
+                    <td>18.0 ft × 13.8 ft</td>
+                    <td><span class="yes-mark">Yes</span> — Photo 1</td>
+                  </tr>
+                  <tr data-room-row="kitchen">
+                    <th scope="row"><span class="room-dot" aria-hidden="true"></span>Kitchen / dining</th>
+                    <td>4.2 m × 3.1 m</td>
+                    <td>13.8 ft × 10.2 ft</td>
+                    <td><span class="yes-mark">Yes</span> — Photo 2</td>
+                  </tr>
+                  <tr data-room-row="bed1">
+                    <th scope="row"><span class="room-dot" aria-hidden="true"></span>Bedroom 1 (primary)</th>
+                    <td>4.0 m × 3.5 m</td>
+                    <td>13.1 ft × 11.5 ft</td>
+                    <td><span class="yes-mark">Yes</span> — Photo 3</td>
+                  </tr>
+                  <tr data-room-row="bed2">
+                    <th scope="row"><span class="room-dot" aria-hidden="true"></span>Bedroom 2</th>
+                    <td>3.4 m × 3.0 m</td>
+                    <td>11.2 ft × 9.8 ft</td>
+                    <td><span class="yes-mark">Yes</span> — Photo 4</td>
+                  </tr>
+                  <tr data-room-row="bath">
+                    <th scope="row"><span class="room-dot" aria-hidden="true"></span>Bathroom (common)</th>
+                    <td>2.4 m × 1.8 m</td>
+                    <td>7.9 ft × 5.9 ft</td>
+                    <td><span class="yes-mark">Yes</span> — Photo 5</td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span class="room-dot room-dot--muted" aria-hidden="true"></span>Ensuite (to Bedroom 1)</th>
+                    <td>2.2 m × 1.5 m</td>
+                    <td>7.2 ft × 4.9 ft</td>
+                    <td><span class="muted">No photograph supplied</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><span class="room-dot room-dot--muted" aria-hidden="true"></span>Balcony</th>
+                    <td>3.0 m × 1.6 m</td>
+                    <td>9.8 ft × 5.2 ft</td>
+                    <td><span class="muted">No photograph supplied</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="facts-card__footnote"><strong>Measurement note:</strong> Dimensions are fictional demo values. Confirm measurement standard (e.g. RERA carpet area), unit basis, and include a measured floor plan before publishing. Do not treat illustrative plan dimensions as survey-accurate.</p>
+          </div>
+
+          <!-- AMENITIES & KEY DETAILS -->
+          <div class="facts-card facts-card--amenities">
+            <div class="facts-card__header">
+              <h3 class="facts-card__title">Amenities &amp; key details</h3>
+              <p class="facts-card__meta">Confirm each item for the actual listing</p>
+            </div>
+
+            <div class="amenity-groups">
+              <div class="amenity-group">
+                <h4 class="amenity-group__title">In the residence</h4>
+                <ul class="checklist">
+                  <li class="checklist__item"><span class="checklist__icon" aria-hidden="true"></span><span>Built-in wardrobe (primary bedroom) <span class="muted">(demo)</span></span></li>
+                  <li class="checklist__item"><span class="checklist__icon" aria-hidden="true"></span><span>Modular kitchen provision <span class="muted">(demo)</span></span></li>
+                  <li class="checklist__item"><span class="checklist__icon" aria-hidden="true"></span><span>Two bathrooms (1 ensuite, 1 common) <span class="muted">(demo)</span></span></li>
+                  <li class="checklist__item"><span class="checklist__icon" aria-hidden="true"></span><span>Balcony off living room <span class="muted">(demo)</span></span></li>
+                  <li class="checklist__item"><span class="checklist__icon" aria-hidden="true"></span><span>Dedicated utility/laundry point <span class="muted">(confirm)</span></span></li>
+                </ul>
+              </div>
+              <div class="amenity-group">
+                <h4 class="amenity-group__title">Building / society</h4>
+                <ul class="checklist">
+                  <li class="checklist__item"><span class="checklist__icon" aria-hidden="true"></span><span>Lift access <span class="muted">(demo)</span></span></li>
+                  <li class="checklist__item"><span class="checklist__icon" aria-hidden="true"></span><span>Covered car parking — 1 bay <span class="muted">(confirm inclusion)</span></span></li>
+                  <li class="checklist__item"><span class="checklist__icon" aria-hidden="true"></span><span>Security / controlled entry <span class="muted">(confirm)</span></span></li>
+                  <li class="checklist__item"><span class="checklist__icon" aria-hidden="true"></span><span>Power backup for common areas <span class="muted">(confirm)</span></span></li>
+                  <li class="checklist__item"><span class="checklist__icon" aria-hidden="true"></span><span>Visitor parking <span class="muted">(confirm)</span></span></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="amenities-note">
+              <p><strong>Note:</strong> Amenities shown are examples for layout only. List only amenities that are verified for this specific listing/society. Do not imply facilities not included in the agreement.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- PRICE CONDITIONS + INQUIRY (action near key price conditions) -->
+    <section class="section section--enquire" id="enquire" aria-labelledby="enquire-heading">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span><span>Price conditions &amp; enquiry</span></p>
+          <h2 class="section-heading__title" id="enquire-heading">Check the details. <span class="section-heading__title-muted">Make an enquiry.</span></h2>
+          <p class="section-heading__lede section-heading__lede--wide">Availability, price conditions and what is included/excluded are shown plainly before the enquiry action. Missing or unconfirmed values are marked — never guessed.</p>
+        </div>
+
+        <div class="enquire-layout">
+          <!-- PRICE & AVAILABILITY CONDITIONS -->
+          <div class="conditions">
+            <div class="conditions__card conditions__card--status">
+              <div class="conditions__status-head">
+                <div>
+                  <p class="meta-label">Availability (demo)</p>
+                  <p class="conditions__status-value">
+                    <span class="status-pill status-pill--provisional status-pill--large">
+                      <span class="status-pill__dot" aria-hidden="true"></span>
+                      Provisional — subject to confirmation
+                    </span>
+                  </p>
+                </div>
+              </div>
+              <dl class="conditions__dl">
+                <div class="conditions__dl-row">
+                  <dt>Listing status</dt>
+                  <dd>Sample listing (not an active offer)</dd>
+                </div>
+                <div class="conditions__dl-row">
+                  <dt>Possession / move-in</dt>
+                  <dd><span class="muted-strong">Provisional:</span> Q2 2027 (indicative, subject to agreement). <span class="muted">Replace with confirmed date/status.</span></dd>
+                </div>
+                <div class="conditions__dl-row">
+                  <dt>Last verified</dt>
+                  <dd><span class="muted">Not verified — demo placeholder.</span> Add verification date before publishing.</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="conditions__card conditions__card--price">
+              <div class="conditions__price-head">
+                <div>
+                  <p class="meta-label">Price (demo)</p>
+                  <p class="conditions__price-value">Price on request</p>
+                </div>
+                <p class="conditions__price-tag">No amount invented</p>
+              </div>
+
+              <p class="conditions__price-note">The asking price has not been supplied for this demo. For a real listing, state the amount and currency clearly, or keep “Price on request” — do not show an estimate as a real price.</p>
+
+              <div class="conditions__split">
+                <div class="conditions__split-col">
+                  <h3 class="conditions__subhead">What may be included (confirm)</h3>
+                  <ul class="plain-list">
+                    <li>1 covered car parking bay <span class="muted">(confirm)</span></li>
+                    <li>Standard society fittings as per agreement <span class="muted">(confirm)</span></li>
+                  </ul>
+                </div>
+                <div class="conditions__split-col">
+                  <h3 class="conditions__subhead">Typically excluded / extra (confirm)</h3>
+                  <ul class="plain-list plain-list--dash">
+                    <li>GST / taxes as applicable <span class="muted">(confirm)</span></li>
+                    <li>Stamp duty &amp; registration <span class="muted">(confirm)</span></li>
+                    <li>Maintenance deposit / society charges <span class="muted">(confirm)</span></li>
+                    <li>Floor rise / PLC / parking charges if any <span class="muted">(confirm)</span></li>
+                  </ul>
+                </div>
+              </div>
+
+              <p class="conditions__disclaimer"><span class="disclaimer-mark" aria-hidden="true">!</span> <strong>Price conditions are indicative demo text.</strong> Confirm the final price, inclusions/exclusions, taxes, statutory charges and payment schedule with AVC Realty &amp; Developers before relying on this information.</p>
+            </div>
+
+            <div class="conditions__card conditions__card--contact">
+              <p class="meta-label">Direct enquiry route (replace with approved details)</p>
+              <div class="contact-routes">
+                <a class="contact-route" href="tel:+910000000000" aria-label="Call AVC Realty and Developers (sample number, replace)">
+                  <span class="contact-route__icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 5.17 12.8 19.8 19.8 0 0 1 2.11 4.14 2 2 0 0 1 4.09 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L8.09 10a16 16 0 0 0 5.91 5.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 16.9Z" stroke="currentColor" stroke-width="1.5"/></svg>
+                  </span>
+                  <span class="contact-route__body">
+                    <span class="contact-route__label">Call (sample)</span>
+                    <span class="contact-route__value">+91 00000 00000</span>
+                  </span>
+                </a>
+                <a class="contact-route" href="mailto:sales@avcrealty.example?subject=Enquiry%3A%20Residence%204B%2C%20The%20Arbour%20(demo)&body=Hello%20AVC%20Realty%20%26%20Developers%2C%0A%0AI%20would%20like%20details%20about%20Residence%204B%2C%20The%20Arbour%20(demo%20listing).%0A%0AName%3A%0APhone%3A%0AMessage%3A%0A" aria-label="Email AVC Realty and Developers (sample address, replace)">
+                  <span class="contact-route__icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 4h16v16H4V4Z" stroke="currentColor" stroke-width="1.5"/><path d="m22 6-10 7L2 6" stroke="currentColor" stroke-width="1.5"/></svg>
+                  </span>
+                  <span class="contact-route__body">
+                    <span class="contact-route__label">Email (sample)</span>
+                    <span class="contact-route__value">sales@avcrealty.example</span>
+                  </span>
+                </a>
+              </div>
+              <p class="contact-routes__note">Sample contact details only. Replace phone/email/WhatsApp with approved AVC Realty &amp; Developers contact channels before publishing.</p>
+            </div>
+          </div>
+          <!-- INQUIRY FORM -->
+          <div class="enquiry-form-wrap">
+            <form class="enquiry-form" id="enquiry-form" novalidate>
+              <div class="enquiry-form__header">
+                <p class="meta-label">Enquiry form</p>
+                <h3 class="enquiry-form__title">Request a viewing or details</h3>
+                <p class="enquiry-form__sub">For Residence 4B, The Arbour (demo). Fields marked <span class="req">*</span> are required.</p>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="enquiry-name">Full name <span class="req" aria-hidden="true">*</span></label>
+                <input class="form-input" id="enquiry-name" name="name" type="text" autocomplete="name" required aria-required="true" aria-describedby="err-name" placeholder="Your name">
+                <p class="form-error" id="err-name" role="status" aria-live="polite"></p>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label class="form-label" for="enquiry-phone">Phone number <span class="req" aria-hidden="true">*</span></label>
+                  <input class="form-input" id="enquiry-phone" name="phone" type="tel" autocomplete="tel" required aria-required="true" aria-describedby="err-phone" placeholder="+91 …">
+                  <p class="form-error" id="err-phone" role="status" aria-live="polite"></p>
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="enquiry-email">Email address</label>
+                  <input class="form-input" id="enquiry-email" name="email" type="email" autocomplete="email" aria-describedby="err-email" placeholder="you@example.com">
+                  <p class="form-error" id="err-email" role="status" aria-live="polite"></p>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="enquiry-interest">I would like to</label>
+                <div class="select-wrap">
+                  <select class="form-input form-select" id="enquiry-interest" name="interest">
+                    <option value="Request full details">Request full details</option>
+                    <option value="Schedule a viewing">Schedule a viewing</option>
+                    <option value="Confirm price and availability">Confirm price and availability</option>
+                    <option value="Ask about documents / RERA">Ask about documents / RERA</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="enquiry-message">Message</label>
+                <textarea class="form-input form-textarea" id="enquiry-message" name="message" rows="4" placeholder="Any questions about price conditions, availability, dimensions, or a viewing time…"></textarea>
+              </div>
+
+              <div class="form-field form-field--check">
+                <label class="check-label">
+                  <input class="check-input" type="checkbox" id="enquiry-consent" name="consent" required aria-required="true" aria-describedby="err-consent">
+                  <span class="check-box" aria-hidden="true"></span>
+                  <span class="check-label__text">I agree to be contacted by AVC Realty &amp; Developers about this enquiry. <span class="req" aria-hidden="true">*</span> <span class="muted">(Sample consent text — replace with approved privacy/consent wording.)</span></span>
+                </label>
+                <p class="form-error" id="err-consent" role="status" aria-live="polite"></p>
+              </div>
+
+              <p class="form-reassurance">This demo form does not send data to a server. On submit it will show a local confirmation and open your email app as a fallback. Connect an approved backend/CRM before using in production.</p>
+
+              <div class="form-actions">
+                <button class="btn btn--primary btn--submit" type="submit" id="enquiry-submit">
+                  <span class="btn__label">Send enquiry</span>
+                  <svg class="btn__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5"/></svg>
+                </button>
+                <p class="form-actions__note">Or call/email using the details shown.</p>
+              </div>
+
+              <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" aria-atomic="true" tabindex="-1"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMPORTANT NOTES / EMPTY-FACTS HANDLING (visible honesty) -->
+    <section class="section section--notes" aria-labelledby="notes-heading">
+      <div class="container notes">
+        <div class="notes__heading">
+          <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span><span>Before publishing</span></p>
+          <h2 class="notes__title" id="notes-heading">Facts to confirm.</h2>
+        </div>
+        <div class="notes__grid">
+          <div class="note">
+            <p class="note__num">01</p>
+            <h3 class="note__title">No price? Say so.</h3>
+            <p class="note__text">This demo uses “Price on request”. If a price is unavailable, keep that label — do not invent a number or a range presented as fact.</p>
+          </div>
+          <div class="note">
+            <p class="note__num">02</p>
+            <h3 class="note__title">Provisional availability.</h3>
+            <p class="note__text">Availability is marked “Provisional / subject to confirmation”. Never show an unconfirmed date as guaranteed possession.</p>
+          </div>
+          <div class="note">
+            <p class="note__num">03</p>
+            <h3 class="note__title">Verified measurements.</h3>
+            <p class="note__text">Dimensions include units (m and ft) and are labelled demo. Replace with verified measurements and state the measurement basis (e.g. RERA carpet area).</p>
+          </div>
+          <div class="note">
+            <p class="note__num">04</p>
+            <h3 class="note__title">Real photos &amp; plan.</h3>
+            <p class="note__text">Photos and floor plan must be the actual listing’s approved assets. Sample stock photos are labelled as non-listing images.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <div class="site-footer__brand-mark">
+          <img class="site-footer__logo" src="assets/logo-on-light.jpeg" data-logo-light="assets/logo-on-light.jpeg" data-logo-dark="assets/logo-on-dark.jpeg" alt="AVC Realty & Developers" width="220" height="84">
+        </div>
+        <p class="site-footer__legal">This page is a <strong>demonstration layout</strong> containing fictional listing data. It is not an offer, solicitation, or listing representation. All property details, availability, pricing, dimensions and imagery must be verified with AVC Realty &amp; Developers before use.</p>
+      </div>
+
+      <div class="site-footer__cols">
+        <div class="site-footer__col">
+          <p class="site-footer__heading">Listing (demo)</p>
+          <ul class="site-footer__list">
+            <li>Residence 4B, The Arbour</li>
+            <li>14 Arbour Lane, Yerwada, Pune (sample)</li>
+            <li>3 bed · 2 bath · 112 sq m (demo)</li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <p class="site-footer__heading">Contact (replace)</p>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="tel:+910000000000">+91 00000 00000</a></li>
+            <li><a class="site-footer__link" href="mailto:sales@avcrealty.example">sales@avcrealty.example</a></li>
+            <li><a class="site-footer__link" href="#enquire">Enquiry form</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <p class="site-footer__heading">Sections</p>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="#photographs">Photographs</a></li>
+            <li><a class="site-footer__link" href="#floor-plan">Floor plan</a></li>
+            <li><a class="site-footer__link" href="#facts">Dimensions &amp; amenities</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container site-footer__bottom">
+      <p>© <span id="footer-year">2026</span> AVC Realty &amp; Developers. Demo page.</p>
+      <p class="site-footer__bottom-note">Built with editable HTML/CSS/JS. No backend connected.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
