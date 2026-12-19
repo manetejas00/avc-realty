@@ -54,6 +54,8 @@ html[data-theme="light"] {
   --focus: #111111;
   --logo-filter: none;
   --shadow-menu: 0 10px 20px rgba(0,0,0,0.06);
+  --on-yellow: #111111;
+  --on-dark-button: #FFFFFF;
 }
 
 /* Dark theme */
@@ -86,6 +88,8 @@ html[data-theme="dark"] {
   --focus: #F4D000;
   --logo-filter: none;
   --shadow-menu: 0 14px 28px rgba(0,0,0,0.35);
+  --on-yellow: #111111;
+  --on-dark-button: #111111;
   --danger-bg: #3A1E1C;
   --success-bg: #162A20;
 }
@@ -296,7 +300,7 @@ table {
 .site-nav__link {
   font-size: 14px;
   font-weight: 500;
-  color: #e7e3dc;
+  color: var(--header-text);
   padding: 8px 0;
   position: relative;
   transition: color var(--transition);
@@ -324,7 +328,7 @@ table {
 }
 .site-nav__link--cta {
   background: var(--yellow);
-  color: #111111;
+  color: var(--on-yellow);
   padding: 13px 22px;
   font-weight: 800;
   margin-left: 8px;
@@ -334,7 +338,7 @@ table {
 .site-nav__link--cta::after { display: none; }
 .site-nav__link--cta:hover {
   background: #ffe44a;
-  color: #111111;
+  color: var(--on-yellow);
 }
 .site-header :focus-visible {
   outline-color: var(--yellow);
@@ -530,11 +534,11 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 }
 .btn--primary {
   background: var(--black);
-  color: var(--black);
+  color: var(--on-dark-button);
 }
 .btn--primary:hover {
   background: var(--yellow);
-  color: var(--black);
+  color: var(--on-yellow);
 }
 .btn--ghost {
   background: transparent;
@@ -566,7 +570,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
   align-items: center;
   gap: 10px;
   background: var(--yellow);
-  color: var(--black);
+  color: var(--on-yellow);
   padding: 14px 20px;
   font-size: 13px;
   font-weight: 700;
@@ -577,7 +581,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 .hero__media-tag-dot {
   width: 8px;
   height: 8px;
-  background: var(--black);
+  background: var(--on-yellow);
   border-radius: 50%;
   flex: 0 0 auto;
 }
@@ -587,7 +591,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 }
 .hero__media-tag-dim {
   font-weight: 500;
-  color: #2e2a00;
+  color: var(--on-yellow);
 }
 .hero__figure {
   margin: 0;
