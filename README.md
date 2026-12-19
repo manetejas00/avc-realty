@@ -13,8 +13,8 @@ This version adds **dark/light mode** with a theme toggle and **dark/light logo 
 - `index.html` — page markup (editable content)
 - `styles.css` — styles / design tokens
 - `app.js` — gallery/plan sync, inquiry form demo feedback, small interactions
-- `assets/logo-on-light.jpeg` — dark-ink logo for light backgrounds/theme
-- `assets/logo-on-dark.jpeg` — light-ink logo for dark backgrounds/theme
+- `assets/logo-on-light.png` — dark-ink logo for light backgrounds/theme
+- `assets/logo-on-dark.png` — light-ink logo for dark backgrounds/theme
 - `assets/logo-source-1.jpeg`, `assets/logo-source-2.jpeg`, `assets/logo.jpeg` — original source files from earlier version
 - `assets/reference.webp` — visual reference used for composition direction
 
