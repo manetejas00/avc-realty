@@ -42,3 +42,9 @@ The following must be supplied and verified before this page goes live. Sample/f
 - The on-page listing content is **fictional demonstration content**. It is labelled on the page.
 - No backend is connected. The inquiry form provides local/demo feedback only and opens the user's mail client via `mailto:` as a fallback. Connect to an approved backend/CRM before treating submissions as captured.
 - Review at narrow (360px) and wide (1400px+) widths. Keyboard focus is visible; reduced-motion preference is respected.
+
+## Documentation
+
+- Agent and skill documentation UI: [docs/agent-system/ui/index.html](docs/agent-system/ui/index.html)
+- Maintainer: https://github.com/manetejas00
+
