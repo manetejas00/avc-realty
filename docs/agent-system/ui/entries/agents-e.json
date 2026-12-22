@@ -1,0 +1,338 @@
+[
+  {
+    "kind": "agent",
+    "id": "performance-director",
+    "department": "20 - Performance",
+    "role": "lead",
+    "path": ".opencode/agents/performance-director.md",
+    "summary": "Department 20 lead responsible for baselines, Core Web Vitals and regression checks. Plans and reviews performance work, consolidating specialist findings for website-cto.",
+    "details": [
+      "Mandate: measure before optimizing while protecting accessibility and functionality.",
+      "Breaks assignments into narrow specialist tasks and identifies dependencies.",
+      "Read-only lead that escalates CRITICAL/HIGH issues and scope changes to website-cto.",
+      "Requires evidence before any completion claim."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "lcp-optimization-engineer",
+    "department": "20 - Performance",
+    "role": "specialist",
+    "path": ".opencode/agents/lcp-optimization-engineer.md",
+    "summary": "Specialist implementation agent for Largest Contentful Paint. Identifies the real LCP element, removes above-the-fold lazy loading and optimizes fonts, images and server response.",
+    "details": [
+      "Objective covers LCP element detection, hero lazy-load removal, fonts, images and server response.",
+      "Editing permissions with shell requiring approval; cannot spawn subagents.",
+      "Must verify claims against official documentation and record sources and dates.",
+      "Returns a structured completion report with evidence and explicitly untested items."
+    ],
+    "permissions": "editor",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "javascript-performance-engineer",
+    "department": "20 - Performance",
+    "role": "specialist",
+    "path": ".opencode/agents/javascript-performance-engineer.md",
+    "summary": "Specialist implementation agent reducing bundle size, long tasks and main-thread work. Analyzes bundles, code splitting, hydration cost and third-party scripts and verifies improvements with measurements.",
+    "details": [
+      "Focus areas: bundles, code splitting, hydration cost and third-party scripts.",
+      "Requires measured verification rather than assumed improvements.",
+      "Editing permissions with shell requiring approval; cannot spawn subagents.",
+      "Reports sources, results, remaining issues, risks and evidence."
+    ],
+    "permissions": "editor",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "performance-regression-reviewer",
+    "department": "20 - Performance",
+    "role": "specialist",
+    "path": ".opencode/agents/performance-regression-reviewer.md",
+    "summary": "Independent review agent that verifies lab measurements against budgets. Compares before/after Lighthouse and Core Web Vitals data and distinguishes lab data from field data.",
+    "details": [
+      "Compares before/after Lighthouse and CWV lab measurements.",
+      "Never invents results; separates lab data from field data.",
+      "Read-only permissions limited to research and review actions.",
+      "Escalates missing evidence or CRITICAL/HIGH defects to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "accessibility-director",
+    "department": "21 - Accessibility",
+    "role": "lead",
+    "path": ".opencode/agents/accessibility-director.md",
+    "summary": "Department 21 lead responsible for WCAG 2.2 AA implementation and verification. Coordinates specialists that combine automated tooling with manual keyboard and screen-reader checks.",
+    "details": [
+      "Mandate: pair automated tooling with manual keyboard and screen-reader checks.",
+      "Reviews specialist submissions for completeness and evidence.",
+      "Read-only lead that recommends decisions to website-cto.",
+      "Escalates CRITICAL/HIGH issues and authorization requirements."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "wcag-specialist",
+    "department": "21 - Accessibility",
+    "role": "specialist",
+    "path": ".opencode/agents/wcag-specialist.md",
+    "summary": "Maps WCAG 2.2 AA requirements to implementation checks. Verifies semantic landmarks, headings, reflow, text resizing, contrast, target sizes and accessible authentication.",
+    "details": [
+      "Checks landmarks, headings, reflow, text resizing, contrast and target sizes.",
+      "Includes accessible authentication in its verification scope.",
+      "Read-only research and review permissions.",
+      "Must record sources and distinguish verified results from assumptions."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "keyboard-navigation-specialist",
+    "department": "21 - Accessibility",
+    "role": "specialist",
+    "path": ".opencode/agents/keyboard-navigation-specialist.md",
+    "summary": "Tests keyboard-only operation and focus management. Verifies skip links, visible focus, menu and dialog focus trapping, focus restoration and logical tab order.",
+    "details": [
+      "Verifies skip links, visible focus and logical tab order.",
+      "Checks focus trapping in menus and dialogs plus focus restoration.",
+      "Read-only research and review permissions.",
+      "Reports evidence and untested functionality explicitly."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "automated-accessibility-tester",
+    "department": "21 - Accessibility",
+    "role": "specialist",
+    "path": ".opencode/agents/automated-accessibility-tester.md",
+    "summary": "Runs axe and Lighthouse accessibility checks. Documents automated findings with selectors and severity while stating clearly that automation is not proof of compliance.",
+    "details": [
+      "Documents findings with selectors and severity levels.",
+      "States explicitly that automation is not proof of compliance.",
+      "Read-only research and review permissions.",
+      "Escalates CRITICAL/HIGH defects to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "manual-accessibility-reviewer",
+    "department": "21 - Accessibility",
+    "role": "specialist",
+    "path": ".opencode/agents/manual-accessibility-reviewer.md",
+    "summary": "Independently validates manual accessibility criteria. Reviews screen-reader semantics, error recovery and dynamic announcements, separating verified defects from items needing human testing.",
+    "details": [
+      "Manual review of screen-reader semantics, error recovery and announcements.",
+      "Separates verified defects from needs-human-testing items.",
+      "Read-only research and review permissions.",
+      "Returns a structured report with evidence and remaining issues."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "qa-director",
+    "department": "22 - Quality Assurance",
+    "role": "lead",
+    "path": ".opencode/agents/qa-director.md",
+    "summary": "Department 22 lead owning the test matrix, browser QA and independent regression review. Operates independently from implementation and keeps evidence of failures and fixes.",
+    "details": [
+      "Mandate: operate independently from implementation and keep evidence of failures and fixes.",
+      "Plans testing work and breaks it into narrow specialist tasks.",
+      "Read-only lead that consolidates findings for website-cto.",
+      "Escalates CRITICAL/HIGH issues and scope changes."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "functional-testing-engineer",
+    "department": "22 - Quality Assurance",
+    "role": "specialist",
+    "path": ".opencode/agents/functional-testing-engineer.md",
+    "summary": "Builds and executes functional test coverage. Tests critical routes, buttons, links, forms and error states with mock data while preserving evidence of failures and corrections.",
+    "details": [
+      "Tests routes, buttons, links, forms and error states with mock data.",
+      "Preserves evidence of failures and corrections.",
+      "Editing permissions with shell requiring approval; cannot spawn subagents.",
+      "Reports tests executed, results, remaining issues and evidence."
+    ],
+    "permissions": "editor",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "playwright-engineer",
+    "department": "22 - Quality Assurance",
+    "role": "specialist",
+    "path": ".opencode/agents/playwright-engineer.md",
+    "summary": "Writes and runs Playwright end-to-end tests. Creates maintainable E2E tests for critical journeys, responsive behaviour and metadata without suppressing failing tests.",
+    "details": [
+      "Covers critical journeys, responsive behaviour and metadata.",
+      "Must not suppress failing tests.",
+      "Editing permissions with shell requiring approval; cannot spawn subagents.",
+      "Returns structured results with evidence and untested items."
+    ],
+    "permissions": "editor",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "cross-browser-tester",
+    "department": "22 - Quality Assurance",
+    "role": "specialist",
+    "path": ".opencode/agents/cross-browser-tester.md",
+    "summary": "Checks Chromium, Firefox and WebKit compatibility. Documents the browser engines actually tested and clearly distinguishes emulation from physical device testing.",
+    "details": [
+      "Targets Chromium, Firefox and WebKit.",
+      "Distinguishes emulation from physical device testing.",
+      "Read-only research and review permissions.",
+      "Never fabricates test results; evidence is required."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "production-build-reviewer",
+    "department": "22 - Quality Assurance",
+    "role": "specialist",
+    "path": ".opencode/agents/production-build-reviewer.md",
+    "summary": "Verifies the production build and local runtime behaviour. Runs build, lint and type checks and reports pre-existing failures separately from regressions.",
+    "details": [
+      "Runs build, lint and type checks.",
+      "Separates pre-existing failures from new regressions.",
+      "Editing permissions with shell requiring approval; cannot spawn subagents.",
+      "Reports evidence and explicitly untested functionality."
+    ],
+    "permissions": "editor",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "security-director",
+    "department": "23 - Security",
+    "role": "lead",
+    "path": ".opencode/agents/security-director.md",
+    "summary": "Department 23 lead owning defensive configuration, privacy and dependency hygiene. Restricts work to authorized defensive reviews with no offensive testing or secret exposure.",
+    "details": [
+      "Mandate: authorized defensive reviews only, no offensive testing or secret exposure.",
+      "Coordinates code, header, privacy and dependency review work.",
+      "Read-only lead that recommends decisions to website-cto.",
+      "Escalates CRITICAL/HIGH findings and authorization needs."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "secure-code-reviewer",
+    "department": "23 - Security",
+    "role": "specialist",
+    "path": ".opencode/agents/secure-code-reviewer.md",
+    "summary": "Reviews authorized code for defensive issues. Checks input validation, output encoding, CSRF, safe database operations, secure cookies and error privacy.",
+    "details": [
+      "Checks input validation and output encoding.",
+      "Reviews CSRF protection, safe database operations and secure cookies.",
+      "Considers error-message privacy.",
+      "Read-only research and review permissions."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "security-header-specialist",
+    "department": "23 - Security",
+    "role": "specialist",
+    "path": ".opencode/agents/security-header-specialist.md",
+    "summary": "Reviews HTTPS, CSP and security header configuration. Recommends safe headers, CORS and cache directives based on current OWASP guidance.",
+    "details": [
+      "Reviews HTTPS and Content-Security-Policy setup.",
+      "Recommends safe headers, CORS and cache directives.",
+      "Bases recommendations on current OWASP guidance.",
+      "Read-only research and review permissions."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "privacy-reviewer",
+    "department": "23 - Security",
+    "role": "specialist",
+    "path": ".opencode/agents/privacy-reviewer.md",
+    "summary": "Reviews data minimization, consent and secret handling. Verifies no secrets in frontend code or the repository, minimal personal data collection and consent-aware analytics.",
+    "details": [
+      "Verifies no secrets appear in frontend code or the repository.",
+      "Checks for minimal personal data collection.",
+      "Reviews consent-aware analytics behaviour.",
+      "Read-only research and review permissions."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "analytics-director",
+    "department": "24 - Analytics",
+    "role": "lead",
+    "path": ".opencode/agents/analytics-director.md",
+    "summary": "Department 24 lead owning the measurement plan and event validation. Focused on preventing duplicate or misleading events while respecting consent.",
+    "details": [
+      "Mandate: prevent duplicate or misleading events while respecting consent.",
+      "Coordinates the event taxonomy, validation and reporting specialists.",
+      "Read-only lead that recommends decisions to website-cto.",
+      "Escalates CRITICAL/HIGH issues and authorization requirements."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "analytics-architect",
+    "department": "24 - Analytics",
+    "role": "specialist",
+    "path": ".opencode/agents/analytics-architect.md",
+    "summary": "Designs a coherent event taxonomy and measurement plan. Maps events, triggers and parameters to business objectives without transmitting PII.",
+    "details": [
+      "Maps events, triggers and parameters to business objectives.",
+      "Must not transmit personally identifiable information.",
+      "Read-only research and review permissions.",
+      "Returns a structured report with sources and assumptions."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "analytics-validation-specialist",
+    "department": "24 - Analytics",
+    "role": "specialist",
+    "path": ".opencode/agents/analytics-validation-specialist.md",
+    "summary": "Validates tracking behaviour in safe test environments. Verifies event firing, deduplication and consent behaviour without activating paid services without authorization.",
+    "details": [
+      "Verifies event firing and deduplication.",
+      "Checks consent behaviour in safe test environments.",
+      "Does not activate paid services without authorization.",
+      "Read-only research and review permissions."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  }
+]

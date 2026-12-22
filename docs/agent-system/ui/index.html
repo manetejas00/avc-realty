@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agent &amp; Skill Directory</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">OC</span>
+      <div>
+        <strong>Agent &amp; Skill Directory</strong>
+        <span class="brand-sub">Multi-agent website development system</span>
+      </div>
+    </div>
+    <div class="search-wrap">
+      <label class="visually-hidden" for="search">Search agents and skills</label>
+      <input id="search" type="search" placeholder="Search by name, department, capability…" autocomplete="off" />
+    </div>
+    <button id="theme-toggle" class="icon-button" type="button" aria-label="Toggle colour theme">◐</button>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar" aria-label="Sections">
+      <p class="nav-label">Browse</p>
+      <ul id="nav-list" class="nav-list"></ul>
+      <p class="nav-label">Legend</p>
+      <ul class="legend">
+        <li><span class="dot dot-agent"></span> Agent</li>
+        <li><span class="dot dot-skill"></span> Skill</li>
+        <li><span class="dot dot-support"></span> Supporting files</li>
+      </ul>
+    </nav>
+
+    <main id="content" class="content" tabindex="-1">
+      <section class="intro" id="intro">
+        <h1>What’s in this system</h1>
+        <p>
+          Every agent definition and skill in the project, grouped and searchable.
+          Agents are the “who” (roles with permissions); skills are the “how” (instructions loaded on demand).
+        </p>
+        <div id="stats" class="stats" aria-live="polite"></div>
+      </section>
+
+      <div class="toolbar" role="group" aria-label="Filters">
+        <div id="kinds" class="chips"></div>
+        <span id="result-count" class="result-count" aria-live="polite"></span>
+      </div>
+
+      <div id="cards" class="cards"></div>
+
+      <nav id="pagination" class="pagination" aria-label="Pagination"></nav>
+    </main>
+  </div>
+
+  <noscript><p class="noscript">This directory needs JavaScript enabled.</p></noscript>
+  <script src="assets/data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

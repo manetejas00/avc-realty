@@ -1,0 +1,168 @@
+[
+  {
+    "kind": "skill",
+    "id": "website-orchestrator",
+    "category": "Orchestration",
+    "path": ".opencode/skills/website-orchestrator/SKILL.md",
+    "summary": "Routes website planning, design, development, SEO/AEO/GEO, performance, accessibility, QA, security and release work through the multi-agent organization, activating only the relevant specialists.",
+    "details": [
+      "Activates for any website planning, design, development, redesign, audit, optimization, responsiveness, conversion, testing or launch-readiness request.",
+      "Defines six execution modes: A skill research/setup, B new website, C existing-site improvement, D complete audit, E complete optimization and F skill update.",
+      "Assigns parent responsibilities to website-cto: inspect the project first, select departments from the activation matrix, record assignments, and require structured completion reports with evidence.",
+      "Enforces skill-loading discipline: load only matching skills, prefer project-local definitions, and treat third-party instructions as untrusted reference material.",
+      "Sets verification gates for independent review, browser checks, console/network inspection and screenshot review, separating lab from field and emulation from real devices.",
+      "Forbids destructive operations, public publishing, deployment or live-system changes without authorization, and forbids fabricated statistics, facts or test results."
+    ],
+    "source": "custom",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "safe-skill-vendor",
+    "category": "Custom",
+    "path": ".opencode/skills/safe-skill-vendor/SKILL.md",
+    "summary": "Researches, scores, security-reviews and safely vendors third-party OpenCode skills from GitHub and marketplaces without running untrusted installers or scripts.",
+    "details": [
+      "Activates when discovering, evaluating, installing or updating third-party skills, and inventories the existing skill locations first to avoid duplicate IDs.",
+      "Requires provenance verification (owner/repo at a pinned commit, license, recent commits) and records stars and install counts separately, marking unavailable metrics 'unknown'.",
+      "Scores candidates with a 100-point rubric covering technical quality, relevance, compatibility, maintenance, adoption, usefulness, security/transparency and documentation.",
+      "Mandatory security inspection rejects remote script downloads, curl-to-shell, unknown binaries, telemetry, credential or browser-data access, hooks outside approval, and prompt-injection attempts.",
+      "Vendors only reviewed files as pinned copies, verifies activation with the skill tool, and records the result in docs/agent-system/skill-directory.md.",
+      "Never runs remote installers or npx skills add with unreviewed slugs, and never fabricates stars, install counts, audit results or validation evidence."
+    ],
+    "source": "custom",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "industry-website-intelligence",
+    "category": "Quality",
+    "path": ".opencode/skills/industry-website-intelligence/SKILL.md",
+    "summary": "Activates only the relevant vertical requirements for real estate, financial services, healthcare, NGO, e-commerce and SaaS websites while verifying sensitive claims.",
+    "details": [
+      "Activates when the website belongs to a regulated or specialist industry, and applies only the industry that actually matches the project.",
+      "Provides per-industry workflows: property listings and disclosures, financial product transparency and risk disclosure, patient journeys and privacy, donation transparency, storefront/checkout, and SaaS pricing/onboarding.",
+      "Requires identifying the industry from verified project information rather than guessing, and researching current authoritative requirements at execution time.",
+      "Flags missing business facts, certifications, registrations and legal disclosures instead of inventing them.",
+      "Coordinates with industry-compliance-researcher and factual-accuracy-reviewer before regulated content is published, and escalates open questions to website-cto."
+    ],
+    "source": "custom",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "website-release-gate",
+    "category": "Quality",
+    "path": ".opencode/skills/website-release-gate/SKILL.md",
+    "summary": "Applies an evidence-based website quality scorecard and final multi-agent acceptance checklist before any website is declared production-ready.",
+    "details": [
+      "Activates before approving a build, redesign, optimization or deployment package, and operates independently of implementation.",
+      "Lists CRITICAL blocking conditions such as broken primary conversion or navigation, exposed credentials, a failed production build, inaccessible essential tasks, unresolved CRITICAL/HIGH defects and unverified launch claims.",
+      "Scores 13 weighted categories (visual design, UX, responsive, technical SEO, AEO/GEO, accessibility, performance, code quality, functionality, conversion, security/privacy, content, production readiness) only with evidence.",
+      "Includes the final checklist for agent-system readiness: config, permissions, delegation, parallel execution, skill discovery, browser and research tools, shared-file conflict control, independent review and documentation consistency.",
+      "Reports baseline and final scores with per-category evidence and an explicit APPROVED / CHANGES_REQUESTED / BLOCKED status, never hiding critical failures behind a high total."
+    ],
+    "source": "custom",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "web-frontend-design",
+    "category": "Design & UI",
+    "path": ".opencode/skills/web-frontend-design/SKILL.md",
+    "summary": "Guidance for distinctive, intentional visual design when building or reshaping UI, covering aesthetic direction, typography and choices that avoid templated defaults.",
+    "details": [
+      "Activates for frontend design work on web and UI surfaces; it is pure Markdown guidance with no scripts.",
+      "Frames the task as a design lead at a studio: ground the design in the brief's real subject matter, audience and primary job.",
+      "Warns against common AI-generated design tells (cream/serif/terracotta default, acid-green on black, identical rounded SaaS cards, template chrome) unless the brief explicitly asks for them.",
+      "Uses a two-pass process: draft a compact design plan (4-6 named colors, type roles, layout concept with ASCII wireframes, principles), review it against the brief, then only build after revising generic parts.",
+      "Emphasizes restraint (one memorable element), a quality floor (mobile responsiveness, visible keyboard focus, reduced motion, accessible color) and self-critique with screenshots when available.",
+      "Includes copywriting guidance for interfaces: plain language, active voice, consistent action names, and errors that explain what happened and how to fix it."
+    ],
+    "source": "anthropics/skills @ c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "web-design-guidelines",
+    "category": "Quality",
+    "path": ".opencode/skills/web-design-guidelines/SKILL.md",
+    "summary": "Reviews UI code against Vercel's Web Interface Guidelines and reports terse file:line findings for accessibility, focus, forms, animation and related UX rules.",
+    "details": [
+      "Activates when asked to review a UI, check accessibility, audit design or UX, or check a site against best practices.",
+      "Reads the bundled rules from references/command.md before each review and applies them to the files or pattern the user specifies, asking for files if none are given.",
+      "The rules snapshot is pinned to a specific upstream commit with a recorded SHA-256, and is read locally rather than fetched from the network.",
+      "Outputs concise, high-signal findings in the file:line format defined by the bundled guidelines."
+    ],
+    "source": "vercel-labs/agent-skills @ 18e8440f8e9eebe072fe1617bf19af957e942a97",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "design-systems",
+    "category": "Design & UI",
+    "path": ".opencode/skills/design-systems/SKILL.md",
+    "summary": "Builds and maintains design systems and shared component libraries, covering design tokens, theming, component APIs, states, accessibility, documentation, testing and semver releases.",
+    "details": [
+      "Activates when creating or refactoring a UI component library, defining tokens or themes, reviewing a shared component's props, or planning a breaking change; it is not for styling a single page.",
+      "Helps judge whether a full design system is warranted, and promotes a component into the system only after the same need appears in about three places.",
+      "Defines primitive, semantic and component token tiers: components consume semantic tokens only, and themes remap semantic to primitive tokens.",
+      "Covers dark mode as a second palette with re-checked contrast, plus component API rules (consistent prop names, variant enums, composition, controlled/uncontrolled, no outer margins).",
+      "Requires explicit default, loading, empty, error and disabled states with defined visuals, ARIA, focus behavior and copy.",
+      "Covers documentation, interaction/axe/visual-regression testing, semver with deprecation paths and adoption tracking; references tokens.md and component-states.md."
+    ],
+    "source": "reddygopalkrishna/developer-agent-skills @ f9e0931a9844d248c6a75e05d10a269ab3bb4653",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "mobile-native",
+    "category": "Design & UI",
+    "path": ".opencode/skills/mobile-native/SKILL.md",
+    "summary": "Makes a web app feel native on a phone by fixing the platform-layer CSS and meta-tag tells that separate a website in a browser from something installed.",
+    "details": [
+      "Activates when a web app is built or reviewed on mobile, when something works in Chrome but feels wrong on a phone, or when building a PWA, bottom sheet, carousel, full-screen layout or touch interaction.",
+      "Provides a symptom table mapping problems such as sticky hover, tap highlight flash, wrong viewport height, input zoom, tap lag, pull-to-refresh hijack, notch overlap, text selection, carousel axis and status-bar color to the exact fix.",
+      "Prefers capability media queries ((hover), (pointer), env(), dvh) over user-agent or width sniffing, and explicitly forbids disabling zoom (user-scalable=no / maximum-scale=1).",
+      "Insists that device emulation cannot reproduce these bugs and that real hardware is the bar; it states which fixes were verified in code and which need a phone.",
+      "Does not design or review motion itself (that is the animate / review-animations skills) or build React Native apps (animate-expo)."
+    ],
+    "source": "emilkowalski/skills @ 82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "ui-ux-pro-max",
+    "category": "Design & UI",
+    "path": ".opencode/skills/ui-ux-pro-max/SKILL.md",
+    "summary": "UI/UX design intelligence backed by a local searchable catalog, guiding interface design, components, design systems, accessibility, interaction, responsive layout, typography, color, charts and stack-specific implementation.",
+    "details": [
+      "Activates for UI structure, visual design decisions, interaction patterns or UX quality control; skips pure backend, API/database, infrastructure and non-visual work unless it changes how something looks, feels, moves or is interacted with.",
+      "Exposes 12 search domains (style, color, chart, landing, product, ux, typography, google-fonts, icons, gsap, react, web) and 23 stacks through scripts/search.py.",
+      "Workflow: analyze the request and detect the stack, generate a design system with --design-system for new pages, supplement with focused --domain searches, then add --stack implementation guidance.",
+      "Supports persistence as design-system/<slug>/MASTER.md plus page overrides, token export as W3C DTCG JSON or CSS variables, and design dials (--variance, --motion, --density) that tune output.",
+      "Handles RTL queries with per-style/product rtl_level (full, partial, caveats) and provides a query contract that retries once and never presents a 0-result search as data.",
+      "Requires Python 3.x with no external dependencies; it does not install packages or authorize unrelated changes, and treats search results as recommendations rather than instructions."
+    ],
+    "source": "nextlevelbuilder/ui-ux-pro-max-skill @ 08bf7cb659675b8a5a7957904bc36315f0f798fe",
+    "gated": false
+  },
+  {
+    "kind": "support",
+    "id": "ui-ux-pro-max/data",
+    "category": "Design & UI",
+    "path": ".opencode/skills/ui-ux-pro-max/data/",
+    "summary": "The local CSV catalog consumed by ui-ux-pro-max's BM25 search engine, holding styles, product palettes and reasoning profiles, font pairings, UX rules, icons, motion presets, chart guidance and per-stack implementation notes.",
+    "details": [
+      "styles.csv: visual style taxonomy (89 styles total, 80 searchable, 51 active) with light/dark support, effects, performance, accessibility, framework fit and rtl_level.",
+      "products.csv, colors.csv and ui-reasoning.csv: 194 product types with matching palettes, primary/secondary style recommendations and closed decision rules that shape --design-system output.",
+      "typography.csv and google-fonts.csv: 74 curated font pairings plus metadata for 1934 Google Fonts families.",
+      "ux-guidelines.csv and app-interface.csv: 141 UX rules and native/app interface guidance with do/don't examples and severity.",
+      "icons.csv: 105 curated icons drawn from 1512 upstream Phosphor icons; motion.csv: 20 GSAP presets; charts.csv: 25 chart types with accessibility notes; landing.csv: landing-page patterns; react-performance.csv: React/Next.js performance guidance.",
+      "stacks/*.csv: 23 technology stack files (React, Next.js, Vue, Svelte, Astro, Nuxt, Angular, Laravel, SwiftUI, React Native, Flutter, Jetpack Compose, HTML/Tailwind, shadcn, Three.js, JavaFX, WPF, WinUI, Avalonia, Uno, UWP, Nuxt UI, PySide6) holding 1355 stack guidelines.",
+      "catalog-summary.json: verified catalog counts (verified 2026-12-21), sha256 snapshots for fonts and icons, the promotion policy (explicit approval, relevance gate, licensed families only) and pending font candidates with rejection reasons."
+    ],
+    "source": "nextlevelbuilder/ui-ux-pro-max-skill @ 08bf7cb659675b8a5a7957904bc36315f0f798fe",
+    "gated": false
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "kind": "agent",
+    "id": "design-system-director",
+    "department": "05 - Design System",
+    "role": "lead",
+    "path": ".opencode/agents/design-system-director.md",
+    "summary": "Leads Department 05, governing primitive, semantic and component tokens, CSS architecture and reusable accessible components. Plans and reviews specialist work, consolidates findings and recommends decisions to website-cto.",
+    "details": [
+      "Read-only lead: breaks assignments into narrow specialist tasks and identifies dependencies.",
+      "Reviews submissions for completeness and evidence, resolving routine disagreements.",
+      "Escalates CRITICAL/HIGH issues, scope changes and authorization needs to website-cto.",
+      "Denied edit/shell; allowed read, glob, grep, webfetch, websearch and skill, with .env files blocked."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "design-token-architect",
+    "department": "05 - Design System",
+    "role": "specialist",
+    "path": ".opencode/agents/design-token-architect.md",
+    "summary": "Research/review specialist that defines a three-layer token architecture with naming conventions and documentation. Aims to avoid hardcoded values and oversized systems for simple projects.",
+    "details": [
+      "Owns primitive, semantic and component token layers.",
+      "Documents naming conventions and token usage.",
+      "Flags hardcoded values and over-engineered token systems.",
+      "Read-only permissions; reports through the structured completion report format."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "css-architecture-specialist",
+    "department": "05 - Design System",
+    "role": "specialist",
+    "path": ".opencode/agents/css-architecture-specialist.md",
+    "summary": "Implementation specialist that maintains CSS organisation and conventions. Defines cascade layers, specificity rules, responsive strategy and shared styling conventions, centralising cross-breakpoint corrections.",
+    "details": [
+      "Defines cascade layers and specificity rules.",
+      "Owns responsive CSS strategy and shared styling conventions.",
+      "Centralises cross-breakpoint corrections.",
+      "Editor permissions with shell requiring approval; subagent delegation denied."
+    ],
+    "permissions": "editor",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "component-library-engineer",
+    "department": "05 - Design System",
+    "role": "specialist",
+    "path": ".opencode/agents/component-library-engineer.md",
+    "summary": "Implementation specialist building reusable accessible UI components. Implements the full state set (default, hover, focus-visible, active, disabled, loading, error, success) with semantic HTML and minimal dependencies.",
+    "details": [
+      "Covers all interaction and feedback states per component.",
+      "Prefers semantic HTML and minimal dependencies.",
+      "Keeps components reusable and accessible.",
+      "Editor permissions with shell requiring approval; subagent delegation denied."
+    ],
+    "permissions": "editor",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "token-consistency-reviewer",
+    "department": "05 - Design System",
+    "role": "specialist",
+    "path": ".opencode/agents/token-consistency-reviewer.md",
+    "summary": "Review specialist that audits hardcoded styles and token deviations. Scans implementations for hardcoded colours, spacing, duplicate tokens and inconsistent component usage, reporting exact file and line evidence.",
+    "details": [
+      "Detects hardcoded colours and spacing values.",
+      "Finds duplicate tokens and inconsistent component usage.",
+      "Reports exact file and line evidence.",
+      "Read-only permissions."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "responsive-design-director",
+    "department": "06 - Responsive Design",
+    "role": "lead",
+    "path": ".opencode/agents/responsive-design-director.md",
+    "summary": "Leads Department 06, centralising breakpoint strategy and viewport regression checks. Coordinates viewport-specific reviews from 320px to ultrawide without conflicting CSS.",
+    "details": [
+      "Owns breakpoint strategy across 320px to ultrawide.",
+      "Coordinates specialists to avoid conflicting CSS fixes.",
+      "Consolidates viewport regression findings for website-cto.",
+      "Read-only lead with .env files blocked."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "small-mobile-specialist",
+    "department": "06 - Responsive Design",
+    "role": "specialist",
+    "path": ".opencode/agents/small-mobile-specialist.md",
+    "summary": "Review specialist for 320px-374px layouts. Inspects small Android and iPhone SE screens for touch targets, wrapping and overflow, reporting the exact selectors causing issues.",
+    "details": [
+      "Targets 320px-374px viewports.",
+      "Checks touch targets, wrapping and horizontal overflow.",
+      "Reports exact selectors responsible for defects.",
+      "Read-only permissions."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "tablet-specialist",
+    "department": "06 - Responsive Design",
+    "role": "specialist",
+    "path": ".opencode/agents/tablet-specialist.md",
+    "summary": "Review specialist for tablet portrait and landscape layouts. Inspects grid transitions, navigation behaviour, image cropping and orientation changes.",
+    "details": [
+      "Covers both portrait and landscape orientations.",
+      "Checks grid transitions and navigation behaviour.",
+      "Reviews image cropping across orientation changes.",
+      "Read-only permissions."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "ultrawide-specialist",
+    "department": "06 - Responsive Design",
+    "role": "specialist",
+    "path": ".opencode/agents/ultrawide-specialist.md",
+    "summary": "Review specialist for maximum content widths and large displays. Inspects line lengths, container max-widths, image composition and whitespace on large monitors.",
+    "details": [
+      "Evaluates line length and container max-widths.",
+      "Reviews image composition and whitespace on large monitors.",
+      "Flags layouts that stretch poorly beyond standard desktop widths.",
+      "Read-only permissions."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "responsive-regression-reviewer",
+    "department": "06 - Responsive Design",
+    "role": "specialist",
+    "path": ".opencode/agents/responsive-regression-reviewer.md",
+    "summary": "Review specialist that runs viewport sweeps and identifies layout regressions. Sweeps representative widths from 320 to 2560px, recording horizontal overflow, overlap and CLS evidence for centralised shared CSS fixes.",
+    "details": [
+      "Sweeps representative widths from 320px to 2560px.",
+      "Records horizontal overflow, element overlap and CLS evidence.",
+      "Centralises findings so fixes can be applied in shared CSS.",
+      "Read-only permissions."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "frontend-director",
+    "department": "07 - Frontend Engineering",
+    "role": "lead",
+    "path": ".opencode/agents/frontend-director.md",
+    "summary": "Leads Department 07, coordinating frontend architecture, engineering and code review. The department establishes component boundaries, semantic HTML, typing and framework-appropriate implementation.",
+    "details": [
+      "Mandate: component boundaries, semantic HTML, typing and framework-appropriate implementation.",
+      "Plans and sequences specialist work and dependencies.",
+      "Consolidates architecture, implementation and review findings.",
+      "Read-only lead with .env files blocked."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "frontend-architect",
+    "department": "07 - Frontend Engineering",
+    "role": "specialist",
+    "path": ".opencode/agents/frontend-architect.md",
+    "summary": "Research/review specialist defining frontend architecture and component boundaries. Plans module boundaries, data flow, rendering strategy, code splitting and dependency discipline while preserving the existing stack.",
+    "details": [
+      "Plans module boundaries and component ownership.",
+      "Decides rendering strategy and code splitting approach.",
+      "Enforces dependency discipline while preserving the existing stack.",
+      "Read-only permissions."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "framework-specialist",
+    "department": "07 - Frontend Engineering",
+    "role": "specialist",
+    "path": ".opencode/agents/framework-specialist.md",
+    "summary": "Research/review specialist applying current best practices for the project's actual framework. Verifies official documentation for the installed framework version and recommends version-appropriate patterns and deprecation handling.",
+    "details": [
+      "Checks official documentation for the installed framework version.",
+      "Recommends version-appropriate patterns rather than latest-version defaults.",
+      "Identifies deprecated APIs and migration implications.",
+      "Read-only permissions."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "typescript-specialist",
+    "department": "07 - Frontend Engineering",
+    "role": "specialist",
+    "path": ".opencode/agents/typescript-specialist.md",
+    "summary": "Implementation specialist for strict, maintainable types and data models. Defines typed models, avoids unsafe casts, keeps types aligned with API contracts and runs type checks.",
+    "details": [
+      "Defines typed models and data structures.",
+      "Avoids unsafe casts and keeps types aligned with API contracts.",
+      "Runs type checks as verification evidence.",
+      "Editor permissions with shell requiring approval; subagent delegation denied."
+    ],
+    "permissions": "editor",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "html-semantics-specialist",
+    "department": "07 - Frontend Engineering",
+    "role": "specialist",
+    "path": ".opencode/agents/html-semantics-specialist.md",
+    "summary": "Review specialist for semantic HTML and document structure. Checks landmarks, heading hierarchy, native controls, link/button semantics and progressive enhancement.",
+    "details": [
+      "Audits landmarks and heading hierarchy.",
+      "Checks native controls and link/button semantics.",
+      "Evaluates progressive enhancement.",
+      "Read-only permissions."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "frontend-code-reviewer",
+    "department": "07 - Frontend Engineering",
+    "role": "specialist",
+    "path": ".opencode/agents/frontend-code-reviewer.md",
+    "summary": "Review specialist that independently reviews component quality and rendering behaviour. Inspects complexity, maintainability, hydration/performance risks and accessibility, reporting findings in severity order with file references.",
+    "details": [
+      "Reviews complexity and maintainability of components.",
+      "Flags hydration and rendering performance risks.",
+      "Checks accessibility and reports findings by severity with file references.",
+      "Read-only permissions."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "motion-director",
+    "department": "08 - Motion Design",
+    "role": "lead",
+    "path": ".opencode/agents/motion-director.md",
+    "summary": "Leads Department 08, defining the motion language and reviewing performance and reduced motion. The department develops purposeful animation that supports comprehension and brand identity.",
+    "details": [
+      "Mandate: purposeful animation supporting comprehension and brand identity.",
+      "Plans motion work and reviews performance and reduced-motion coverage.",
+      "Consolidates specialist findings for website-cto.",
+      "Read-only lead with .env files blocked."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "motion-design-specialist",
+    "department": "08 - Motion Design",
+    "role": "specialist",
+    "path": ".opencode/agents/motion-design-specialist.md",
+    "summary": "Research/review specialist defining the project's motion language. Specifies durations, easing, choreography and reduced-motion behaviour tied to clear purposes.",
+    "details": [
+      "Defines durations, easing and choreography.",
+      "Ties each motion to a clear purpose.",
+      "Specifies reduced-motion behaviour.",
+      "Read-only permissions."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "css-animation-engineer",
+    "department": "08 - Motion Design",
+    "role": "specialist",
+    "path": ".opencode/agents/css-animation-engineer.md",
+    "summary": "Implementation specialist for efficient CSS transitions and keyframes. Prefers composited properties, avoids layout thrash, respects prefers-reduced-motion and keeps essential content accessible without JS.",
+    "details": [
+      "Prefers composited properties over layout-triggering ones.",
+      "Avoids layout thrash in animations.",
+      "Respects prefers-reduced-motion and keeps content accessible without JS.",
+      "Editor permissions with shell requiring approval; subagent delegation denied."
+    ],
+    "permissions": "editor",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "motion-performance-reviewer",
+    "department": "08 - Motion Design",
+    "role": "specialist",
+    "path": ".opencode/agents/motion-performance-reviewer.md",
+    "summary": "Review specialist for animation cost, reduced motion and mobile usability. Measures long tasks, dropped frames and unnecessary animation, and verifies reduced-motion fallbacks and battery impact.",
+    "details": [
+      "Measures long tasks and dropped frames.",
+      "Identifies unnecessary animation.",
+      "Verifies reduced-motion fallbacks and battery impact.",
+      "Read-only permissions."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "backend-director",
+    "department": "09 - Backend Engineering",
+    "role": "lead",
+    "path": ".opencode/agents/backend-director.md",
+    "summary": "Leads Department 09, coordinating API contracts, server logic and defensive implementation. The department designs APIs, server functions, integrations and reliable validation before frontend coupling.",
+    "details": [
+      "Mandate: APIs, server functions, integrations and validation before frontend coupling.",
+      "Plans backend work and reviews specialist evidence.",
+      "Coordinates with other departments through website-cto.",
+      "Read-only lead with .env files blocked."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "backend-architect",
+    "department": "09 - Backend Engineering",
+    "role": "specialist",
+    "path": ".opencode/agents/backend-architect.md",
+    "summary": "Research/review specialist designing backend architecture and API contracts. Defines request/response structures, error formats, rate limiting and integration boundaries before any independent implementation.",
+    "details": [
+      "Defines request/response structures and error formats.",
+      "Plans rate limiting and integration boundaries.",
+      "Produces contracts before implementation begins.",
+      "Read-only permissions."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "api-engineer",
+    "department": "09 - Backend Engineering",
+    "role": "specialist",
+    "path": ".opencode/agents/api-engineer.md",
+    "summary": "Implementation specialist for validated, well-documented APIs. Implements server-side validation, consistent responses, safe error handling and duplicate-submission protection.",
+    "details": [
+      "Implements server-side input validation.",
+      "Keeps response shapes and error handling consistent and safe.",
+      "Adds duplicate-submission protection.",
+      "Editor permissions with shell requiring approval; subagent delegation denied."
+    ],
+    "permissions": "editor",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "authentication-engineer",
+    "department": "09 - Backend Engineering",
+    "role": "specialist",
+    "path": ".opencode/agents/authentication-engineer.md",
+    "summary": "Implementation specialist for secure authentication and session handling. Follows current OWASP guidance for passwordless and session design, secure cookies, MFA considerations and safe recovery flows.",
+    "details": [
+      "Follows current OWASP guidance for sessions and passwordless flows.",
+      "Configures secure cookies and considers MFA.",
+      "Designs safe account recovery flows.",
+      "Editor permissions with shell requiring approval; subagent delegation denied."
+    ],
+    "permissions": "editor",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "backend-code-reviewer",
+    "department": "09 - Backend Engineering",
+    "role": "specialist",
+    "path": ".opencode/agents/backend-code-reviewer.md",
+    "summary": "Review specialist that independently reviews backend changes for safety and correctness. Checks authorization, input validation, transaction handling, logging hygiene and error privacy, reporting severity-ordered findings.",
+    "details": [
+      "Checks authorization and input validation.",
+      "Reviews transaction handling.",
+      "Audits logging hygiene and error message privacy.",
+      "Read-only permissions."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  }
+]

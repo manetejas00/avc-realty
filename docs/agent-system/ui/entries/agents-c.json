@@ -1,0 +1,324 @@
+[
+  {
+    "kind": "agent",
+    "id": "database-director",
+    "department": "10 - Database",
+    "role": "lead",
+    "path": ".opencode/agents/database-director.md",
+    "summary": "Leads Department 10 and reports to website-cto, with a mandate to maintain data integrity through minimal schema complexity and authorized migrations. Plans and reviews department work, consolidates specialist findings and recommends decisions upward.",
+    "details": [
+      "Breaks assignments into narrow specialist tasks and tracks dependencies.",
+      "Reviews specialist submissions for completeness and evidence, resolving routine disagreements.",
+      "Escalates CRITICAL/HIGH issues, scope changes and authorization needs to website-cto.",
+      "Read-only lead: does not edit implementation files or central task registers.",
+      "Denied access to .env and .env.* files; .env.example is allowed."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "database-architect",
+    "department": "10 - Database",
+    "role": "specialist",
+    "path": ".opencode/agents/database-architect.md",
+    "summary": "Specialist in Department 10 that models entities, indexes and relationships for a normalized but purposeful schema. Avoids unnecessary complexity and never modifies production data unconditionally.",
+    "details": [
+      "Designs entity relationships, indexes and overall schema structure.",
+      "Weighs simplicity against normalization when modeling data.",
+      "Verifies claims against current official documentation and records sources and dates.",
+      "Reports through the standard structured completion report and escalates CRITICAL/HIGH defects."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "schema-design-specialist",
+    "department": "10 - Database",
+    "role": "specialist",
+    "path": ".opencode/agents/schema-design-specialist.md",
+    "summary": "Specialist in Department 10 that details field types, constraints, uniqueness and referential integrity matched to application requirements. Produces concrete schema specifications rather than high-level models.",
+    "details": [
+      "Specifies field types, constraints and uniqueness rules.",
+      "Ensures referential integrity aligns with application requirements.",
+      "Records sources and dates when relying on official documentation.",
+      "Works only within the assigned task ID, files and declared scope."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "database-quality-reviewer",
+    "department": "10 - Database",
+    "role": "specialist",
+    "path": ".opencode/agents/database-quality-reviewer.md",
+    "summary": "Specialist in Department 10 that audits schema, queries and migration safety. Looks specifically for destructive changes, missing indexes, injection risks and backup/recovery readiness.",
+    "details": [
+      "Flags destructive schema or data changes before they ship.",
+      "Checks for missing indexes and query injection risks.",
+      "Reviews backup and recovery readiness.",
+      "Returns a structured report with evidence rather than unverified success claims."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "technical-seo-director",
+    "department": "11 - Technical SEO",
+    "role": "lead",
+    "path": ".opencode/agents/technical-seo-director.md",
+    "summary": "Leads Department 11, which owns crawlability, indexability, metadata and sitemaps. The department verifies current official search documentation before implementing version-sensitive SEO.",
+    "details": [
+      "Plans department work and splits it into narrow specialist tasks.",
+      "Consolidates specialist findings and resolves routine disagreements.",
+      "Recommends decisions to website-cto for final delegation and approval.",
+      "Read-only lead with no access to .env or .env.* files.",
+      "Escalates CRITICAL/HIGH issues and authorization requirements upward."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "crawlability-specialist",
+    "department": "11 - Technical SEO",
+    "role": "specialist",
+    "path": ".opencode/agents/crawlability-specialist.md",
+    "summary": "Specialist in Department 11 that audits crawl paths, status codes and internal linking. Checks redirects, broken links, orphan pages, crawl depth and JavaScript rendering against official search docs.",
+    "details": [
+      "Examines redirects, broken links and orphan pages.",
+      "Measures crawl depth and internal link reachability.",
+      "Checks JavaScript rendering behavior against official documentation.",
+      "Records sources and dates for version-sensitive findings."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "metadata-specialist",
+    "department": "11 - Technical SEO",
+    "role": "specialist",
+    "path": ".opencode/agents/metadata-specialist.md",
+    "summary": "Specialist in Department 11 that defines unique titles, descriptions and social metadata. Ensures every indexable page has a unique title, description, Open Graph tags and canonical URL while preventing duplicates.",
+    "details": [
+      "Checks title and meta description uniqueness per indexable page.",
+      "Specifies Open Graph and social metadata.",
+      "Aligns canonical URLs and prevents duplicate metadata.",
+      "Works within the assigned scope and reports evidence."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "technical-seo-reviewer",
+    "department": "11 - Technical SEO",
+    "role": "specialist",
+    "path": ".opencode/agents/technical-seo-reviewer.md",
+    "summary": "Specialist in Department 11 that independently validates implemented SEO recommendations. Verifies robots directives, sitemaps, canonicals and noindex protection for private routes, without guaranteeing rankings.",
+    "details": [
+      "Verifies robots directives and sitemap correctness.",
+      "Checks canonicals and noindex protection on private routes.",
+      "Independently validates work rather than accepting implementer claims.",
+      "Explicitly avoids ranking guarantees."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "content-seo-director",
+    "department": "12 - Content SEO",
+    "role": "lead",
+    "path": ".opencode/agents/content-seo-director.md",
+    "summary": "Leads Department 12, which owns keyword-to-page mapping and on-page content structure. The department researches genuine search intent and builds topic authority without fabricated metrics.",
+    "details": [
+      "Plans and coordinates content SEO research and review.",
+      "Breaks assignments into specialist tasks and identifies dependencies.",
+      "Consolidates findings and recommends decisions to website-cto.",
+      "Read-only lead; escalates CRITICAL/HIGH issues upward."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "keyword-research-specialist",
+    "department": "12 - Content SEO",
+    "role": "specialist",
+    "path": ".opencode/agents/keyword-research-specialist.md",
+    "summary": "Specialist in Department 12 that builds evidence-based keyword-to-page mapping. Researches real customer language and intent and never invents search volume, difficulty or traffic numbers.",
+    "details": [
+      "Maps keywords to specific pages based on evidence.",
+      "Mines real customer language and search intent.",
+      "Never fabricates search volume, difficulty or traffic metrics.",
+      "Records sources and dates for its research."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "on-page-seo-specialist",
+    "department": "12 - Content SEO",
+    "role": "specialist",
+    "path": ".opencode/agents/on-page-seo-specialist.md",
+    "summary": "Specialist in Department 12 that optimizes headings, content structure and internal links. Aligns page headings and content with search intent while preventing duplicate targeting and keyword stuffing.",
+    "details": [
+      "Aligns headings and content with genuine search intent.",
+      "Prevents duplicate keyword targeting across pages.",
+      "Guards against keyword stuffing.",
+      "Works within the assigned task ID and declared scope."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "content-quality-reviewer",
+    "department": "12 - Content SEO",
+    "role": "specialist",
+    "path": ".opencode/agents/content-quality-reviewer.md",
+    "summary": "Specialist in Department 12 that reviews content usefulness, originality and accuracy. Checks for thin content, doorway pages, mass-produced location pages and unsupported claims.",
+    "details": [
+      "Detects thin content and doorway-page patterns.",
+      "Flags mass-produced location pages lacking real value.",
+      "Checks whether claims are supported.",
+      "Returns a structured report distinguishing verified findings from assumptions."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "aeo-director",
+    "department": "13 - Answer Engine Optimization",
+    "role": "lead",
+    "path": ".opencode/agents/aeo-director.md",
+    "summary": "Leads Department 13, which owns answer-oriented content and direct-answer patterns. The department makes genuine answers easy to extract, understand and reference in answer engines.",
+    "details": [
+      "Plans department work and decomposes it into specialist tasks.",
+      "Reviews submissions for completeness and evidence.",
+      "Recommends decisions to website-cto for approval and integration.",
+      "Read-only lead; escalates scope changes and authorization needs."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "question-research-specialist",
+    "department": "13 - Answer Engine Optimization",
+    "role": "specialist",
+    "path": ".opencode/agents/question-research-specialist.md",
+    "summary": "Specialist in Department 13 that identifies genuine customer questions. Collects them from customers, support material and public sources, avoiding fake FAQs created solely for traffic.",
+    "details": [
+      "Sources real questions from customers, support material and public data.",
+      "Rejects fabricated FAQs written only to attract traffic.",
+      "Records sources and dates for collected questions.",
+      "Escalates when evidence is unavailable."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "direct-answer-specialist",
+    "department": "13 - Answer Engine Optimization",
+    "role": "specialist",
+    "path": ".opencode/agents/direct-answer-specialist.md",
+    "summary": "Specialist in Department 13 that writes concise, contextual direct answers. Structures content as answer, details, evidence, limitations and next action, ensuring answers make sense independently.",
+    "details": [
+      "Writes concise direct answers that stand alone.",
+      "Follows an answer → details → evidence → limitations → next action structure.",
+      "Checks that answers remain understandable out of context.",
+      "Works within the assigned scope with evidence-based reporting."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "answer-accuracy-reviewer",
+    "department": "13 - Answer Engine Optimization",
+    "role": "specialist",
+    "path": ".opencode/agents/answer-accuracy-reviewer.md",
+    "summary": "Specialist in Department 13 that verifies factual accuracy and clarity of answers. Cross-checks sensitive claims, dates, pricing and eligibility, and reports unsupported statements for correction.",
+    "details": [
+      "Cross-checks dates, pricing, eligibility and other sensitive claims.",
+      "Reports unsupported statements for correction.",
+      "Reviews answers for clarity as well as accuracy.",
+      "Requires sources and evidence before accepting a claim."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "geo-director",
+    "department": "14 - Generative Engine Optimization",
+    "role": "lead",
+    "path": ".opencode/agents/geo-director.md",
+    "summary": "Leads Department 14, which owns entity clarity, machine readability and evidence-based AI visibility. The department focuses on separating verified AI discovery practices from speculation.",
+    "details": [
+      "Plans GEO work and assigns narrow specialist tasks.",
+      "Consolidates findings and flags speculative techniques.",
+      "Recommends decisions to website-cto for final approval.",
+      "Read-only lead with no access to .env or .env.* files."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "ai-search-researcher",
+    "department": "14 - Generative Engine Optimization",
+    "role": "specialist",
+    "path": ".opencode/agents/ai-search-researcher.md",
+    "summary": "Specialist in Department 14 that researches current AI-powered search and crawler policies. Uses official provider documentation and distinguishes search crawling, training and user-initiated retrieval controls.",
+    "details": [
+      "Researches AI search crawler policies from official provider docs.",
+      "Separates search crawling, model training and user-initiated retrieval controls.",
+      "Records sources and dates for policy findings.",
+      "Escalates when documentation is unavailable or ambiguous."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "entity-optimization-specialist",
+    "department": "14 - Generative Engine Optimization",
+    "role": "specialist",
+    "path": ".opencode/agents/entity-optimization-specialist.md",
+    "summary": "Specialist in Department 14 that clarifies organizational and topical entities. Establishes consistent who/what/where/how facts, authorship and source attribution across pages.",
+    "details": [
+      "Ensures consistent who/what/where/how facts across pages.",
+      "Clarifies organizational and topical entity identity.",
+      "Checks authorship and source attribution.",
+      "Improves machine readability without fabricating signals."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "geo-evidence-reviewer",
+    "department": "14 - Generative Engine Optimization",
+    "role": "specialist",
+    "path": ".opencode/agents/geo-evidence-reviewer.md",
+    "summary": "Specialist in Department 14 that separates verified GEO practices from speculative techniques. Rejects unverified ranking guarantees, hidden AI instructions and experimental files presented as established factors.",
+    "details": [
+      "Rejects unverified ranking guarantees.",
+      "Flags hidden AI instructions and manipulative tactics.",
+      "Treats experimental files (such as llms.txt-style artifacts) as unproven until documented.",
+      "Requires evidence before accepting a GEO technique."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  }
+]

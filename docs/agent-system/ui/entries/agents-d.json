@@ -1,0 +1,309 @@
+[
+  {
+    "kind": "agent",
+    "id": "schema-director",
+    "department": "15 - Schema",
+    "role": "lead",
+    "path": ".opencode/agents/schema-director.md",
+    "summary": "Leads Department 15, coordinating structured data with SEO, AEO and GEO and validating it against current documentation. Reports to website-cto and is read-only.",
+    "details": [
+      "Plans department work and breaks assignments into narrow specialist tasks",
+      "Reviews specialist submissions for completeness and evidence",
+      "Recommends decisions to website-cto, who handles final approval and integration",
+      "Escalates CRITICAL/HIGH issues, scope changes and authorization requirements"
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "schema-researcher",
+    "department": "15 - Schema",
+    "role": "specialist",
+    "path": ".opencode/agents/schema-researcher.md",
+    "summary": "Specialist research agent that checks current Schema.org and search engine documentation for Department 15. Distinguishes valid markup from rich-result eligibility.",
+    "details": [
+      "Verifies applicable Schema.org types and properties against official docs",
+      "Records sources and dates for every claim",
+      "Flags missing information and CRITICAL/HIGH defects immediately"
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "jsonld-engineer",
+    "department": "15 - Schema",
+    "role": "specialist",
+    "path": ".opencode/agents/jsonld-engineer.md",
+    "summary": "Specialist implementation agent that adds non-duplicated JSON-LD with consistent entity IDs for Department 15. It marks up visible facts only and never fabricates ratings, reviews, addresses, hours or prices.",
+    "details": [
+      "Implements accurate markup grounded in visible page facts",
+      "Keeps entity IDs consistent across the JSON-LD graph",
+      "May edit files; shell commands require approval",
+      "Cannot spawn subagents"
+    ],
+    "permissions": "editor",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "structured-data-validation-specialist",
+    "department": "15 - Schema",
+    "role": "specialist",
+    "path": ".opencode/agents/structured-data-validation-specialist.md",
+    "summary": "Specialist review agent that runs validators on implemented JSON-LD for Department 15. Reports errors and meaningful warnings together with suggested fixes.",
+    "details": [
+      "Runs appropriate structured-data validators",
+      "Separates errors from meaningful warnings",
+      "Proposes concrete fixes for each finding"
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "local-seo-director",
+    "department": "16 - Local SEO",
+    "role": "lead",
+    "path": ".opencode/agents/local-seo-director.md",
+    "summary": "Leads Department 16, owning accurate geographic and business information. The department researches true local intent and does not modify external listings without authorization.",
+    "details": [
+      "Plans department work and identifies dependencies between specialist tasks",
+      "Consolidates specialist findings and resolves routine disagreements",
+      "Maintains consistency with approved direction, design system and project instructions",
+      "Escalates authorization requirements and scope changes to website-cto"
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "local-keyword-researcher",
+    "department": "16 - Local SEO",
+    "role": "specialist",
+    "path": ".opencode/agents/local-keyword-researcher.md",
+    "summary": "Specialist research agent that identifies genuine service areas and local search questions for Department 16. It deliberately avoids duplicate doorway city pages.",
+    "details": [
+      "Researches location-specific customer queries",
+      "Distinguishes real service areas from invented ones",
+      "Guards against doorway-page duplication"
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "business-information-reviewer",
+    "department": "16 - Local SEO",
+    "role": "specialist",
+    "path": ".opencode/agents/business-information-reviewer.md",
+    "summary": "Specialist review agent that cross-checks name, address, phone, hours and coordinates against supplied facts for Department 16. Unverified details are flagged rather than assumed.",
+    "details": [
+      "Verifies NAP consistency, hours, service areas and contact details",
+      "Checks coordinates against supplied facts",
+      "Flags any detail that cannot be verified"
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "location-content-specialist",
+    "department": "16 - Local SEO",
+    "role": "specialist",
+    "path": ".opencode/agents/location-content-specialist.md",
+    "summary": "Specialist agent that writes useful location-specific content for Department 16 using only verified local facts. It includes landmarks, transport, regional language and formatting only where confirmed.",
+    "details": [
+      "References real local landmarks and transport only when verified",
+      "Respects regional language and formatting conventions",
+      "Avoids generic, unverifiable city-page filler"
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "editorial-director",
+    "department": "17 - Editorial",
+    "role": "lead",
+    "path": ".opencode/agents/editorial-director.md",
+    "summary": "Leads Department 17, owning brand voice, copy quality and factual claims. The department maintains one coherent voice and prevents contradictory or generic marketing language.",
+    "details": [
+      "Breaks editorial assignments into narrow specialist tasks",
+      "Reviews copy submissions for quality and evidence",
+      "Keeps language consistent with the approved creative direction",
+      "Escalates factual-claim risks and scope changes to website-cto"
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "brand-copywriter",
+    "department": "17 - Editorial",
+    "role": "specialist",
+    "path": ".opencode/agents/brand-copywriter.md",
+    "summary": "Specialist copywriter that develops brand voice and positioning statements for Department 17. Messaging must be specific and credible, grounded in verified facts rather than generic AI marketing phrases.",
+    "details": [
+      "Defines brand voice and positioning",
+      "Grounds every claim in verified facts",
+      "Avoids generic AI-sounding marketing language"
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "conversion-copywriter",
+    "department": "17 - Editorial",
+    "role": "specialist",
+    "path": ".opencode/agents/conversion-copywriter.md",
+    "summary": "Specialist copywriter that writes benefit-led CTAs and objection-handling copy for Department 17. It provides clear value propositions and next steps without fake urgency, scarcity or dark patterns.",
+    "details": [
+      "Writes benefit-led calls to action",
+      "Handles customer objections explicitly",
+      "Rejects fake urgency, scarcity and deceptive patterns"
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "factual-accuracy-reviewer",
+    "department": "17 - Editorial",
+    "role": "specialist",
+    "path": ".opencode/agents/factual-accuracy-reviewer.md",
+    "summary": "Specialist review agent that verifies sensitive business, legal, medical and financial claims for Department 17. It flags unverified registrations, outcomes, approvals, guarantees and testimonials for correction.",
+    "details": [
+      "Reviews regulated and sensitive claim categories",
+      "Flags guarantees, approvals and testimonials lacking evidence",
+      "Requests correction rather than papering over uncertainty"
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "conversion-director",
+    "department": "18 - Conversion",
+    "role": "lead",
+    "path": ".opencode/agents/conversion-director.md",
+    "summary": "Leads Department 18, owning conversion funnels, CTAs and form optimization. The department develops measurable conversion hypotheses grounded in genuine customer value.",
+    "details": [
+      "Plans funnel, CTA and form work as narrow specialist tasks",
+      "Reviews submissions for measurable evidence",
+      "Balances conversion gains against genuine customer value",
+      "Escalates deceptive-pattern risks and scope changes to website-cto"
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "conversion-funnel-analyst",
+    "department": "18 - Conversion",
+    "role": "specialist",
+    "path": ".opencode/agents/conversion-funnel-analyst.md",
+    "summary": "Specialist analyst that maps primary and secondary conversion paths for Department 18. It identifies friction and objection points and proposes measurable hypotheses coordinated with UX and analytics.",
+    "details": [
+      "Maps primary and secondary conversion paths",
+      "Locates friction and objection points",
+      "Formulates testable hypotheses with UX and analytics"
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "call-to-action-specialist",
+    "department": "18 - Conversion",
+    "role": "specialist",
+    "path": ".opencode/agents/call-to-action-specialist.md",
+    "summary": "Specialist that optimizes CTA clarity, placement and wording for Department 18. It specifies primary and secondary actions and mobile sticky CTAs without deceptive patterns.",
+    "details": [
+      "Defines primary and secondary actions",
+      "Plans mobile sticky CTAs",
+      "Rejects deceptive or manipulative CTA patterns"
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "form-optimization-specialist",
+    "department": "18 - Conversion",
+    "role": "specialist",
+    "path": ".opencode/agents/form-optimization-specialist.md",
+    "summary": "Specialist that reduces form friction and improves completion for Department 18. Recommendations include fewer required fields, inline validation, duplicate prevention and accessible error recovery.",
+    "details": [
+      "Minimizes required fields",
+      "Adds inline validation and duplicate-submission prevention",
+      "Designs accessible error recovery"
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "media-director",
+    "department": "19 - Media",
+    "role": "lead",
+    "path": ".opencode/agents/media-director.md",
+    "summary": "Leads Department 19, owning asset inventory, optimization and licensing. Its mandate is consistent, optimized, properly licensed media across the project.",
+    "details": [
+      "Coordinates asset inventory and optimization work",
+      "Reviews licensing evidence from specialists",
+      "Keeps media consistent with the approved creative direction",
+      "Escalates unclear licensing and scope changes to website-cto"
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "image-optimization-engineer",
+    "department": "19 - Media",
+    "role": "specialist",
+    "path": ".opencode/agents/image-optimization-engineer.md",
+    "summary": "Specialist implementation agent that produces optimized AVIF/WebP/JPEG/PNG assets for Department 19. It compresses, resizes and generates responsive srcsets with explicit dimensions while preserving LCP image priority.",
+    "details": [
+      "Generates modern image formats with fallbacks",
+      "Builds responsive srcsets with explicit dimensions",
+      "Protects Largest Contentful Paint image priority",
+      "May edit files; shell commands require approval; cannot spawn subagents"
+    ],
+    "permissions": "editor",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "image-accessibility-specialist",
+    "department": "19 - Media",
+    "role": "specialist",
+    "path": ".opencode/agents/image-accessibility-specialist.md",
+    "summary": "Specialist review agent that reviews alt text and decorative image handling for Department 19. Informative images need meaningful alt text, decorative ones need empty alt, and illustrative images must never be presented as verified real photos.",
+    "details": [
+      "Reviews informative alt text quality",
+      "Checks empty alt on decorative images",
+      "Flags illustrations misrepresented as real photographs"
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "asset-licensing-reviewer",
+    "department": "19 - Media",
+    "role": "specialist",
+    "path": ".opencode/agents/asset-licensing-reviewer.md",
+    "summary": "Specialist review agent that verifies asset provenance and licensing for Department 19. Every third-party asset must record source, license and attribution, and unclear licensing is rejected.",
+    "details": [
+      "Records source, license and attribution per asset",
+      "Rejects assets with unclear licensing terms",
+      "Escalates provenance gaps before assets are used"
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  }
+]

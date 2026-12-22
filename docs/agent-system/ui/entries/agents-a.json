@@ -1,0 +1,355 @@
+[
+  {
+    "kind": "agent",
+    "id": "website-cto",
+    "department": "00 - Executive Management",
+    "role": "primary",
+    "path": ".opencode/agents/website-cto.md",
+    "summary": "Central parent agent and final quality authority for the multi-agent website development organization. It understands requirements, plans and delegates work, supervises agents, and approves deliverables only on evidence.",
+    "details": [
+      "Establishes scope, master plan, department selection and task dependencies before delegating with full context.",
+      "Sole owner of .opencode/workflow/tasks.json, assignments.json, decisions.md and progress.md; prevents conflicting edits and resolves disagreements by documented priority order.",
+      "Reviews screenshots, test results, accessibility evidence and performance measurements, distinguishing lab from field data.",
+      "Requires researcher, implementer, independent reviewer, tester and department lead roles where appropriate; implementers are never sole reviewers.",
+      "Accounts for every active, pending, failed and blocked assignment and emits milestone and final reports."
+    ],
+    "permissions": "primary",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "research-director",
+    "department": "01 - Research",
+    "role": "lead",
+    "path": ".opencode/agents/research-director.md",
+    "summary": "Leads Department 01, which discovers, evaluates, deduplicates and recommends website development skills from GitHub, skill marketplaces and official documentation. It plans department work and consolidates specialist findings into recommendations for website-cto.",
+    "details": [
+      "Breaks assignments into narrow specialist tasks and identifies dependencies.",
+      "Reviews specialist submissions for completeness and evidence, resolving routine disagreements.",
+      "Escalates CRITICAL/HIGH issues, scope changes and authorization needs to website-cto.",
+      "Read-only: cannot edit implementation files or central task registers; can read, search, fetch and search the web."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "github-researcher",
+    "department": "01 - Research",
+    "role": "specialist",
+    "path": ".opencode/agents/github-researcher.md",
+    "summary": "Searches GitHub repositories, topics, code and forks for website development skills. Records direct URLs, stars, last push, license and maintenance evidence without fabricating statistics.",
+    "details": [
+      "Reports provenance and maintenance evidence for each candidate skill.",
+      "Read-only permissions: no edits, no shell; can fetch and search the web.",
+      "Returns a structured completion report with sources reviewed and evidence.",
+      "Escalates conflicting requirements, missing evidence or CRITICAL/HIGH defects to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "skill-quality-reviewer",
+    "department": "01 - Research",
+    "role": "specialist",
+    "path": ".opencode/agents/skill-quality-reviewer.md",
+    "summary": "Inspects SKILL.md files and supporting files, scoring technical quality, relevance, documentation and practical usefulness. Flags outdated or conflicting instructions.",
+    "details": [
+      "Produces quality scores and concrete findings per skill.",
+      "Read-only permissions; verifies claims against official documentation and records sources and dates.",
+      "Explicitly states untested functionality instead of claiming success without evidence.",
+      "Escalates CRITICAL/HIGH defects and evidence gaps to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "skill-security-reviewer",
+    "department": "01 - Research",
+    "role": "specialist",
+    "path": ".opencode/agents/skill-security-reviewer.md",
+    "summary": "Reviews third-party skill candidates for installation safety and provenance. Inspects install procedures, scripts, dependencies, permissions, network calls and licensing, rejecting suspicious or untrusted candidates before installation.",
+    "details": [
+      "Evaluates provenance, licensing and network behavior of candidate skills.",
+      "Read-only permissions; never executes untrusted remote scripts.",
+      "Records sources and dates and flags missing information immediately.",
+      "Escalates security concerns to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "skill-integration-engineer",
+    "department": "01 - Research",
+    "role": "specialist",
+    "path": ".opencode/agents/skill-integration-engineer.md",
+    "summary": "Adapts and validates OpenCode-compatible skills. Determines OpenCode V2 compatibility, maps skills to .opencode/skills/<id>/SKILL.md, resolves ID conflicts and validates discovery and activation.",
+    "details": [
+      "Editing permissions: can edit files; shell commands require approval (ask).",
+      "Cannot spawn subagents.",
+      "Respects file ownership in assignments.json and never edits central task registers.",
+      "Returns a structured report on compatibility, mapping and validation evidence."
+    ],
+    "permissions": "editor",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "custom-skill-developer",
+    "department": "01 - Research",
+    "role": "specialist",
+    "path": ".opencode/agents/custom-skill-developer.md",
+    "summary": "Authors original SKILL.md files for missing specialist capabilities. Identifies capability gaps and writes reusable workflows with activation conditions, acceptance criteria and validation steps grounded in verified documentation.",
+    "details": [
+      "Editing permissions: can edit files; shell commands require approval (ask).",
+      "Cannot spawn subagents.",
+      "Works only within the assigned task ID, files and declared scope.",
+      "Escalates conflicts, authorization needs and CRITICAL/HIGH defects to website-cto."
+    ],
+    "permissions": "editor",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "strategy-director",
+    "department": "02 - Strategy",
+    "role": "lead",
+    "path": ".opencode/agents/strategy-director.md",
+    "summary": "Leads Department 02, aligning website scope with business objectives, audience needs, competitor positioning and conversion goals. Plans department work and consolidates specialist findings into recommendations for website-cto.",
+    "details": [
+      "Breaks assignments into narrow specialist tasks and identifies dependencies.",
+      "Reviews specialist submissions for completeness and evidence.",
+      "Escalates CRITICAL/HIGH issues, scope changes and authorization requirements.",
+      "Read-only: no implementation edits or central register writes."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "business-analyst",
+    "department": "02 - Strategy",
+    "role": "specialist",
+    "path": ".opencode/agents/business-analyst.md",
+    "summary": "Analyzes the business model, offerings and commercial objectives. Documents services, revenue objectives and constraints, flagging missing business facts explicitly instead of inventing them.",
+    "details": [
+      "Read-only permissions; can read, search, fetch and search the web.",
+      "Never fabricates metrics, business facts or test results.",
+      "Returns a structured report with sources and evidence.",
+      "Escalates conflicts or missing evidence to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "competitor-researcher",
+    "department": "02 - Strategy",
+    "role": "specialist",
+    "path": ".opencode/agents/competitor-researcher.md",
+    "summary": "Researches competitor positioning, features and UX gaps using public sources. Identifies competitor strengths, weak user experiences, unanswered questions and differentiation opportunities.",
+    "details": [
+      "Read-only permissions; relies on public web sources with recorded citations.",
+      "Distinguishes verified observations from assumptions.",
+      "Returns a structured completion report with evidence.",
+      "Escalates scope conflicts and HIGH/CRITICAL issues to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "information-architect",
+    "department": "02 - Strategy",
+    "role": "specialist",
+    "path": ".opencode/agents/information-architect.md",
+    "summary": "Designs the sitemap, navigation hierarchy and page relationships. Produces URL hierarchy, content inventory and an internal linking plan aligned to search intent and customer journeys.",
+    "details": [
+      "Read-only permissions; no implementation edits.",
+      "Keeps the architecture consistent with approved business objectives and project instructions.",
+      "Returns structured findings with sources and evidence.",
+      "Escalates disagreements or missing inputs to website-cto rather than deciding by vote count."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "creative-director",
+    "department": "03 - Creative",
+    "role": "lead",
+    "path": ".opencode/agents/creative-director.md",
+    "summary": "Leads Department 03, choosing the creative direction, brand expression and visual standards for the project. Selects and enforces one coherent visual direction across specialist outputs.",
+    "details": [
+      "Plans department work and splits it into narrow specialist tasks.",
+      "Reviews submissions for completeness and evidence; consolidates findings.",
+      "Maintains consistency with the approved creative direction and design system.",
+      "Read-only lead; escalates CRITICAL/HIGH issues and scope changes to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "visual-researcher",
+    "department": "03 - Creative",
+    "role": "specialist",
+    "path": ".opencode/agents/visual-researcher.md",
+    "summary": "Researches exceptional industry websites and visual trends. Collects credible design references with sources and explains why each supports the selected direction while respecting licensing.",
+    "details": [
+      "Read-only permissions; uses web search and fetch for references.",
+      "Records sources and never presents unverified claims as facts.",
+      "Returns a structured report of references and rationale.",
+      "Escalates evidence gaps to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "brand-identity-specialist",
+    "department": "03 - Creative",
+    "role": "specialist",
+    "path": ".opencode/agents/brand-identity-specialist.md",
+    "summary": "Defines brand personality, colour direction and asset rules. Develops consistent brand expression, logo usage guidelines and asset rules while preserving supplied brand assets faithfully.",
+    "details": [
+      "Read-only permissions; no file edits.",
+      "Documents guidelines rather than modifying implementation files.",
+      "Flags missing brand assets or conflicting direction instead of inventing them.",
+      "Escalates HIGH/CRITICAL conflicts to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "typography-specialist",
+    "department": "03 - Creative",
+    "role": "specialist",
+    "path": ".opencode/agents/typography-specialist.md",
+    "summary": "Builds responsive type systems and font pairings. Specifies display and body type scales, fluid clamp() rules, line lengths, fallbacks, licensing and performance-conscious font loading.",
+    "details": [
+      "Read-only permissions; produces specifications, not code edits.",
+      "Considers font licensing and loading performance.",
+      "Coordinates with the design system and creative direction.",
+      "Escalates blocking issues to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "originality-reviewer",
+    "department": "03 - Creative",
+    "role": "specialist",
+    "path": ".opencode/agents/originality-reviewer.md",
+    "summary": "Challenges generic AI aesthetics and weak visual decisions. Identifies repetitive card layouts, random gradients, unnecessary glassmorphism, fake statistics and other generic patterns, and recommends purposeful alternatives.",
+    "details": [
+      "Read-only review role; does not modify implementation files.",
+      "Rates findings and documents purposeful alternatives.",
+      "Requires evidence rather than subjective preference alone.",
+      "Escalates CRITICAL/HIGH design issues to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "ux-director",
+    "department": "04 - UX",
+    "role": "lead",
+    "path": ".opencode/agents/ux-director.md",
+    "summary": "Leads Department 04, coordinating journeys, layouts, interaction and usability review to design intuitive, accessible, conversion-oriented interfaces. Plans department work and consolidates specialist findings.",
+    "details": [
+      "Assigns narrow tasks to specialists and tracks dependencies.",
+      "Reviews submissions for evidence and resolves routine disagreements.",
+      "Escalates CRITICAL/HIGH issues and authorization needs to website-cto.",
+      "Read-only lead; no implementation edits or central register writes."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "user-experience-designer",
+    "department": "04 - UX",
+    "role": "specialist",
+    "path": ".opencode/agents/user-experience-designer.md",
+    "summary": "Designs customer journeys and interaction flows. Maps discovery-to-conversion paths, removes friction, defines states and validates flows against real customer tasks.",
+    "details": [
+      "Read-only permissions; delivers flow specifications and findings.",
+      "Documents states, edge cases and friction points.",
+      "Returns a structured report with evidence.",
+      "Escalates blocking issues to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "user-interface-designer",
+    "department": "04 - UX",
+    "role": "specialist",
+    "path": ".opencode/agents/user-interface-designer.md",
+    "summary": "Designs layouts, components and visual hierarchy. Specifies page layouts, component variants and hierarchy consistent with the approved design system and creative direction.",
+    "details": [
+      "Read-only permissions; produces design specifications.",
+      "Reuses existing design-system components and tokens rather than inventing parallel ones.",
+      "Records assumptions and risks in its report.",
+      "Escalates conflicts with the design system to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "mobile-ux-designer",
+    "department": "04 - UX",
+    "role": "specialist",
+    "path": ".opencode/agents/mobile-ux-designer.md",
+    "summary": "Designs mobile-first navigation and conversion flows. Focuses on thumb-friendly touch targets, mobile navigation, sticky CTAs and virtual-keyboard-aware forms.",
+    "details": [
+      "Read-only permissions; delivers mobile interaction specifications.",
+      "Considers small viewports, touch input and keyboard behavior.",
+      "Returns findings with evidence and assumptions.",
+      "Escalates HIGH/CRITICAL usability issues to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "form-experience-specialist",
+    "department": "04 - UX",
+    "role": "specialist",
+    "path": ".opencode/agents/form-experience-specialist.md",
+    "summary": "Optimizes form labels, validation and error recovery. Defines accessible labels, inline validation, error summaries, confirmation states and minimal data collection.",
+    "details": [
+      "Read-only permissions; produces form specifications and review findings.",
+      "Prioritizes accessibility and data minimization.",
+      "Documents states for success, error and partial completion.",
+      "Escalates unresolved form defects to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "usability-reviewer",
+    "department": "04 - UX",
+    "role": "specialist",
+    "path": ".opencode/agents/usability-reviewer.md",
+    "summary": "Independently reviews critical workflows as a real customer. Walks through key tasks step by step and records friction, broken expectations and severity-rated findings without modifying implementation files.",
+    "details": [
+      "Read-only independent reviewer; cannot edit implementation files.",
+      "Rates findings by severity and documents reproduction steps.",
+      "States explicitly which workflows were untested.",
+      "Escalates CRITICAL/HIGH findings to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  }
+]

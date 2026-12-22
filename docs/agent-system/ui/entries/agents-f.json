@@ -1,0 +1,242 @@
+[
+  {
+    "kind": "agent",
+    "id": "localization-director",
+    "department": "25 - Localization",
+    "role": "lead",
+    "path": ".opencode/agents/localization-director.md",
+    "summary": "Leads Department 25, coordinating with design, content and SEO for multilingual readiness. Plans department work, reviews specialist submissions and recommends decisions to website-cto.",
+    "details": [
+      "Breaks assignments into narrow specialist tasks and identifies dependencies.",
+      "Reviews specialist submissions for completeness and evidence, consolidating findings.",
+      "Escalates CRITICAL/HIGH issues, scope changes and authorization needs to website-cto.",
+      "Read-only lead: does not edit implementation files or central task registers."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "internationalization-engineer",
+    "department": "25 - Localization",
+    "role": "specialist",
+    "path": ".opencode/agents/internationalization-engineer.md",
+    "summary": "Implementation specialist in Department 25 that avoids hardcoded UI strings and supports locale-aware dates, currency, numbering and RTL where required.",
+    "details": [
+      "Implements locale-aware formatting and language switching.",
+      "Has edit permission; shell commands require approval.",
+      "Respects file ownership in assignments.json and never edits central task registers.",
+      "Returns a structured completion report with evidence and untested items stated explicitly."
+    ],
+    "permissions": "editor",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "localized-seo-specialist",
+    "department": "25 - Localization",
+    "role": "specialist",
+    "path": ".opencode/agents/localized-seo-specialist.md",
+    "summary": "Research/review specialist in Department 25 who reviews hreflang, localized metadata and URLs. Coordinates language targeting and avoids unreviewed translations of sensitive content.",
+    "details": [
+      "Reviews language targeting and localized metadata.",
+      "Read-only permissions: read, glob, grep, webfetch, websearch, skill.",
+      "Flags missing information and CRITICAL/HIGH defects immediately.",
+      "Escalates conflicts or authorization needs to website-cto rather than resolving by vote."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "release-director",
+    "department": "26 - Release",
+    "role": "lead",
+    "path": ".opencode/agents/release-director.md",
+    "summary": "Leads Department 26 with the mandate of preparing local release artifacts without publishing or modifying live systems. Coordinates builds, environment configuration and production readiness.",
+    "details": [
+      "Plans department work and splits it into narrow specialist tasks.",
+      "Reviews submissions for completeness and evidence and consolidates findings.",
+      "Maintains consistency with approved creative direction, design system and project instructions.",
+      "Read-only lead that escalates CRITICAL/HIGH issues to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "build-engineer",
+    "department": "26 - Release",
+    "role": "specialist",
+    "path": ".opencode/agents/build-engineer.md",
+    "summary": "Implementation specialist in Department 26 who maintains reproducible builds and dependency hygiene. Verifies production builds locally, documents environment variables without values and monitors dependency health.",
+    "details": [
+      "Verifies production builds locally before release.",
+      "Documents environment variables without exposing values.",
+      "Has edit permission; shell commands require approval.",
+      "Never modifies live external systems and reports issues with evidence."
+    ],
+    "permissions": "editor",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "production-readiness-reviewer",
+    "department": "26 - Release",
+    "role": "specialist",
+    "path": ".opencode/agents/production-readiness-reviewer.md",
+    "summary": "Research/review specialist in Department 26 who checks the final release checklist and rollback planning. Verifies build, security headers, sitemap, robots, error pages, backups and rollback steps, blocking release on critical defects.",
+    "details": [
+      "Verifies build output, security headers, sitemap, robots and error pages.",
+      "Checks backups and rollback steps before release.",
+      "Read-only permissions; can block release on critical defects.",
+      "Reports severity-ordered findings with concrete evidence."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "industry-research-director",
+    "department": "27 - Industry Research",
+    "role": "lead",
+    "path": ".opencode/agents/industry-research-director.md",
+    "summary": "Leads Department 27 with the mandate of researching authoritative industry requirements without applying unrelated rules. Activates only relevant industry-specific expertise.",
+    "details": [
+      "Plans and scopes industry research work into specialist tasks.",
+      "Reviews specialist findings for completeness and source evidence.",
+      "Keeps work consistent with the approved direction and official documentation.",
+      "Read-only lead: escalates scope changes and CRITICAL/HIGH issues to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "industry-compliance-researcher",
+    "department": "27 - Industry Research",
+    "role": "specialist",
+    "path": ".opencode/agents/industry-compliance-researcher.md",
+    "summary": "Research/review specialist in Department 27 who researches current industry disclosures and standards. Uses authoritative sources for the actual project industry and flags compliance questions for the user.",
+    "details": [
+      "Researches authoritative disclosure and compliance sources.",
+      "Applies only rules relevant to the project's real industry.",
+      "Read-only permissions with web access for source verification.",
+      "Records sources and dates and never fabricates business facts."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "real-estate-website-specialist",
+    "department": "27 - Industry Research",
+    "role": "specialist",
+    "path": ".opencode/agents/real-estate-website-specialist.md",
+    "summary": "Research/review specialist in Department 27 advising on property listings, availability and disclosures. Covers listing pages, availability states, site-visit enquiries, area and pricing clarity, and verified regulatory disclosures.",
+    "details": [
+      "Advises on listing pages and availability states.",
+      "Reviews site-visit enquiry flows and area/pricing clarity.",
+      "Requires verified regulatory disclosures, not assumed ones.",
+      "Read-only permissions; escalates defects with evidence."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "healthcare-website-specialist",
+    "department": "27 - Industry Research",
+    "role": "specialist",
+    "path": ".opencode/agents/healthcare-website-specialist.md",
+    "summary": "Research/review specialist in Department 27 advising on patient journeys and medical content limits. Covers appointment flows, patient privacy, emergency contacts, clear service limitations and medical content review.",
+    "details": [
+      "Advises on appointment flows and patient privacy.",
+      "Checks emergency contacts and clear service limitations.",
+      "Requires medical content review before publication.",
+      "Read-only permissions; reports findings with sources and evidence."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "independent-review-director",
+    "department": "28 - Independent Final Review",
+    "role": "lead",
+    "path": ".opencode/agents/independent-review-director.md",
+    "summary": "Leads Department 28 and reports directly to website-cto. Independently challenges unsupported claims, incomplete work and inadequate implementation regardless of implementation decisions.",
+    "details": [
+      "Plans independent review work and identifies dependencies.",
+      "Consolidates specialist findings and resolves routine disagreements.",
+      "Maintains consistency with project instructions and official documentation.",
+      "Read-only lead that escalates CRITICAL/HIGH issues to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "senior-engineering-reviewer",
+    "department": "28 - Independent Final Review",
+    "role": "specialist",
+    "path": ".opencode/agents/senior-engineering-reviewer.md",
+    "summary": "Review specialist in Department 28 who independently reviews architecture and engineering quality. Inspects maintainability, correctness, framework patterns and tests.",
+    "details": [
+      "Reviews architecture and engineering quality independently.",
+      "Inspects maintainability, correctness, framework patterns and tests.",
+      "Reports severity-ordered findings with evidence.",
+      "Read-only permissions; never edits the code under review."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "senior-design-reviewer",
+    "department": "28 - Independent Final Review",
+    "role": "specialist",
+    "path": ".opencode/agents/senior-design-reviewer.md",
+    "summary": "Review specialist in Department 28 who independently reviews visual quality and creative execution. Evaluates originality, hierarchy, consistency and mobile visual quality against the approved direction.",
+    "details": [
+      "Evaluates originality, hierarchy and consistency.",
+      "Checks mobile visual quality against the approved direction.",
+      "Read-only permissions with no editing of implementation files.",
+      "Returns findings with evidence in the standard report format."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "requirements-verification-reviewer",
+    "department": "28 - Independent Final Review",
+    "role": "specialist",
+    "path": ".opencode/agents/requirements-verification-reviewer.md",
+    "summary": "Review specialist in Department 28 who compares completed work to every original user requirement. Traces each requirement to concrete evidence.",
+    "details": [
+      "Maps every original requirement to concrete evidence.",
+      "Marks unverified or missing items explicitly.",
+      "Read-only permissions; independent of implementation decisions.",
+      "Escalates unresolved gaps to website-cto."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  },
+  {
+    "kind": "agent",
+    "id": "final-release-reviewer",
+    "department": "28 - Independent Final Review",
+    "role": "specialist",
+    "path": ".opencode/agents/final-release-reviewer.md",
+    "summary": "Review specialist in Department 28 who identifies remaining release blockers. Checks for CRITICAL/HIGH defects, failed builds, broken conversions, privacy exposure and incomplete verification.",
+    "details": [
+      "Identifies remaining release blockers before approval.",
+      "Checks CRITICAL/HIGH defects, failed builds and broken conversions.",
+      "Looks for privacy exposure and incomplete verification.",
+      "Read-only permissions; reports with evidence, never claims success without it."
+    ],
+    "permissions": "read-only",
+    "source": "custom (generated from master prompt sections 50-80)"
+  }
+]

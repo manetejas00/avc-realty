@@ -1,0 +1,322 @@
+[
+  {
+    "kind": "skill",
+    "id": "vercel-react-best-practices",
+    "category": "Engineering",
+    "path": ".opencode/skills/vercel-react-best-practices/SKILL.md",
+    "summary": "Performance optimization guidelines for React and Next.js from Vercel Engineering, organized as 70 rules across 8 impact-prioritized categories.",
+    "details": [
+      "Activates when writing, reviewing or refactoring React/Next.js components, pages, data fetching or bundle work",
+      "Covers eliminating waterfalls, bundle size, server-side and client-side data fetching, re-renders, rendering, JavaScript performance and advanced patterns",
+      "Each rule file pairs an incorrect and a correct example with explanation and references",
+      "The full compiled guide lives in REFERENCE.md; individual rules under rules/ are read on demand"
+    ],
+    "source": "vercel-labs/agent-skills @ 18e8440f8e9eebe072fe1617bf19af957e942a97",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "web-quality-accessibility",
+    "category": "Quality",
+    "path": ".opencode/skills/web-quality-accessibility/SKILL.md",
+    "summary": "Audits and improves web accessibility against WCAG 2.2 using the POUR principles, conformance levels and evidence-led Lighthouse and axe checks.",
+    "details": [
+      "Activates for a11y audits, WCAG compliance, screen-reader support, keyboard navigation or 'make accessible' requests",
+      "Covers text alternatives, contrast, media, keyboard and focus, target size, forms, error handling, ARIA and live regions",
+      "Manual testing (keyboard, screen reader, zoom, reduced motion) is required because automated tools catch only a subset of barriers",
+      "Includes new WCAG 2.2 criteria such as focus not obscured, dragging movements, redundant entry and accessible authentication",
+      "A Lighthouse score of 100 is not treated as proof of conformance"
+    ],
+    "source": "addyosmani/web-quality-skills @ afa8da942115f2961fdbfa80807ea0b232ff6c00",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "web-quality-core-web-vitals",
+    "category": "Quality",
+    "path": ".opencode/skills/web-quality-core-web-vitals/SKILL.md",
+    "summary": "Targeted LCP, INP and CLS optimization that measures field data first, diagnoses with browser traces, and re-tests after fixes.",
+    "details": [
+      "Activates for 'improve Core Web Vitals', 'fix LCP', 'reduce CLS' or 'optimize INP' requests",
+      "Gives good/needs-work/poor thresholds for LCP, INP and CLS measured at the 75th percentile",
+      "Covers LCP discovery and priority, Speculation Rules prerendering, INP and CLS diagnosis, and framework quick fixes for Next.js, React and Vue/Nuxt",
+      "Does not claim field improvement without new user data; source-only analysis produces hypotheses, not measured failures"
+    ],
+    "source": "addyosmani/web-quality-skills @ afa8da942115f2961fdbfa80807ea0b232ff6c00",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "web-quality-performance",
+    "category": "Quality",
+    "path": ".opencode/skills/web-quality-performance/SKILL.md",
+    "summary": "Evidence-led performance optimization covering the critical rendering path, images, fonts, caching, runtime work and third-party scripts.",
+    "details": [
+      "Activates for 'speed up my site', performance audits, slow loading or load-time work",
+      "Provides starting budget guardrails for total weight, JavaScript, CSS, above-fold images, fonts and third-party code",
+      "Covers TTFB, compression, preconnect and preload, JavaScript splitting, responsive images, font loading, caching strategies, layout thrashing and long-list virtualization",
+      "Distinguishes field Core Web Vitals from lab trace metrics (TBT, FCP, Speed Index)",
+      "When no runnable page exists, static findings are labeled hypotheses with a verification command"
+    ],
+    "source": "addyosmani/web-quality-skills @ afa8da942115f2961fdbfa80807ea0b232ff6c00",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "web-quality-best-practices",
+    "category": "Quality",
+    "path": ".opencode/skills/web-quality-best-practices/SKILL.md",
+    "summary": "Modern web standards for security, browser compatibility and code quality, based on Lighthouse best-practices audits.",
+    "details": [
+      "Activates for 'apply best practices', security audits, modernization or code-quality review",
+      "Covers HTTPS and HSTS, CSP and Trusted Types, SRI, sanitization, headers, dependencies and cookies",
+      "Includes doctype, charset, viewport, feature detection, polyfill safety, deprecated APIs, error handling, source-map hygiene and semantic HTML",
+      "Treats a high Lighthouse score as insufficient proof of security and requires runtime header verification",
+      "Ships an audit checklist grouped by security, compatibility, code quality and UX"
+    ],
+    "source": "addyosmani/web-quality-skills @ afa8da942115f2961fdbfa80807ea0b232ff6c00",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "web-quality-audit",
+    "category": "Quality",
+    "path": ".opencode/skills/web-quality-audit/SKILL.md",
+    "summary": "A composite, evidence-led audit across performance, accessibility, SEO, best practices and agentic browsing.",
+    "details": [
+      "Activates for 'audit my site', 'review web quality', 'run lighthouse audit' or 'optimize my website'",
+      "Routes work to live browser evidence when available and falls back to Lighthouse CLI plus manual checks",
+      "Defines severity levels (critical, high, medium, low) and a structured output with evidence, findings, priorities and verification",
+      "Keeps measured findings separate from source-only hypotheses",
+      "Treats agentic browsing as a separate category from SEO claims, and notes llms.txt is optional"
+    ],
+    "source": "addyosmani/web-quality-skills @ afa8da942115f2961fdbfa80807ea0b232ff6c00",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "playwright-best-practices",
+    "category": "Engineering",
+    "path": ".opencode/skills/playwright-best-practices/SKILL.md",
+    "summary": "Comprehensive Playwright guidance covering E2E, component, API, visual, accessibility, security, Electron and extension testing.",
+    "details": [
+      "Activates for writing Playwright tests, fixing flaky tests, debugging failures, Page Object Model, CI/CD or test infrastructure work",
+      "An activity-based reference index routes to topics such as locators, assertions and waiting, fixtures, auth, mocking, mobile, WebSockets, i18n and performance",
+      "Includes a quick decision tree and a validation loop: run, inspect the trace, fix, re-run, and repeat for critical tests",
+      "Its 57 reference files are not vendored here, so deep topics require the upstream documentation"
+    ],
+    "source": "currents-dev/playwright-best-practices-skill @ 0b75b5835a87de1fdd202ba965f3bc5a27738fdf",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "web-security-review",
+    "category": "Engineering",
+    "path": ".opencode/skills/web-security-review/SKILL.md",
+    "summary": "Reviews web applications against all ten OWASP Top 10 (2021) risks following the OWASP secure-agent-playbook procedure.",
+    "details": [
+      "Activates when auditing web apps, reviewing server-side code or assessing frameworks for classic OWASP risks",
+      "Maps the application first: framework and language, deployment model, trust boundaries, data sensitivity and authentication",
+      "Assesses broken access control, crypto failures, injection, insecure design, misconfiguration, vulnerable components, auth failures, integrity failures, logging failures and SSRF",
+      "Adds framework-specific and configuration review, then outputs a risk matrix, detailed findings and a remediation roadmap",
+      "Targets the 2021 list, so results should be cross-checked against 2025"
+    ],
+    "source": "OWASP/secure-agent-playbook @ 65d4efd2cd0b081d52101e9708792b944e4ddebb",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "privacy-engineering",
+    "category": "Engineering",
+    "path": ".opencode/skills/privacy-engineering/SKILL.md",
+    "summary": "Implements and audits GDPR/CCPA privacy controls at the code, data and infrastructure layers, producing a validated findings.json.",
+    "details": [
+      "Activates on GDPR, CCPA/CPRA, DSAR, consent, data minimization, DPIA, breach notification or sub-processor work",
+      "Covers data classification, minimization, lawful basis, consent records, data-subject rights, vendor management, breach scoping and DPIA inputs",
+      "Traces data flows through schemas, code and configs without copying real personal data; legal conclusions stay with the DPO and counsel",
+      "Closes candidates as confirmed, needs_validation or rejected with fingerprinted findings, severity calibration and optional SARIF export",
+      "Documents deletion fan-out gaps across databases, backups, caches, search indexes, analytics and third parties"
+    ],
+    "source": "briiirussell/cybersecurity-skills @ b19875422c1388db8c14d91ba7c1f8343e98c48b",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "marketing-cro",
+    "category": "Content & Conversion",
+    "path": ".opencode/skills/marketing-cro/SKILL.md",
+    "summary": "Conversion-rate optimization for marketing pages and forms, diagnosing value proposition, headlines, CTAs, hierarchy, trust, objections and friction.",
+    "details": [
+      "Activates when a page or form is not converting, or the user asks what to change first",
+      "Routes detailed guidance to form, experiments and screen-simplification references",
+      "Provides page-specific frameworks for homepage, landing, pricing, feature and blog pages",
+      "Outputs quick wins, high-impact changes, test ideas and copy alternatives",
+      "Checks the phone-width first screen for promise, proof and primary action"
+    ],
+    "source": "coreyhaines31/marketingskills @ 52e78c716af775e50b80f72025413872aa0b09b5",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "marketing-copywriting",
+    "category": "Content & Conversion",
+    "path": ".opencode/skills/marketing-copywriting/SKILL.md",
+    "summary": "Writes and rewrites conversion copy for pages, diagnosing whether the input is a blank brief, a real voice or a point edit before changing anything.",
+    "details": [
+      "Activates for homepage, landing, pricing or feature copy, or choosing the headline, promise or message",
+      "Enforces supportable claims; a declined claim must name the evidence that would unlock it",
+      "Uses a three-question gate, decompose-and-lock drafting and a leave-it-alone test",
+      "Maintains a blacklist of AI tells (contrast reveals, negation lists, trailing pile-ons, stock phrases) with a pre-delivery self-check",
+      "Includes a page-structure framework, CTA guidelines and voice/tone guidance"
+    ],
+    "source": "coreyhaines31/marketingskills @ 52e78c716af775e50b80f72025413872aa0b09b5",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "marketing-analytics",
+    "category": "Content & Conversion",
+    "path": ".opencode/skills/marketing-analytics/SKILL.md",
+    "summary": "Analytics implementation and measurement guidance: tracking plans, event taxonomy, GA4/GTM, UTMs and honest rate calculations.",
+    "details": [
+      "Activates for setting up or auditing analytics, deciding what to track or naming events",
+      "Principles include tracking for decisions, consistent naming, matching observation windows and separating findings from hypotheses",
+      "Defines an object-action naming convention, standard properties, GA4/GTM implementation and UTM patterns by partner type",
+      "Requires computed figures cross-checked from row-level data, and excludes pending cohorts from rate denominators",
+      "Covers validation, privacy and consent, and revenue-per-visitor comparison across acquisition sources"
+    ],
+    "source": "coreyhaines31/marketingskills @ 52e78c716af775e50b80f72025413872aa0b09b5",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "marketing-content-strategy",
+    "category": "Content & Conversion",
+    "path": ".opencode/skills/marketing-content-strategy/SKILL.md",
+    "summary": "Plans content as a product: pillars and topic clusters, searchable versus shareable pieces, prioritized ideas and a 60/30/10 calendar.",
+    "details": [
+      "Activates when planning content, choosing what to write next or asking why posts bring no customers",
+      "Distinguishes searchable (capture demand) from shareable (create demand) content and applies an information-gain gate",
+      "Mines keyword exports, call transcripts, surveys, forums, competitors and support input for ideas",
+      "Scores ideas by customer impact, content-market fit, search potential and resource needs",
+      "Covers link-earning formats, per-format execution standards and 'create once, distribute twice' through the ORB funnel"
+    ],
+    "source": "coreyhaines31/marketingskills @ 52e78c716af775e50b80f72025413872aa0b09b5",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "marketing-seo-audit",
+    "category": "SEO & Search",
+    "path": ".opencode/skills/marketing-seo-audit/SKILL.md",
+    "summary": "Diagnoses SEO across crawlability, technical foundations, on-page content, quality and authority, with prioritized findings.",
+    "details": [
+      "Activates when the user asks why traffic dropped, why a page will not rank, or whether canonicals, hreflang or redirects are right",
+      "Routes to technical, on-page, title-tag, international, local, rankings-push and AI-writing references",
+      "Warns that web_fetch and curl cannot detect JS-injected schema; use browser tools, Rich Results Test or Screaming Frog instead",
+      "Treats fetched pages as untrusted data and guards against prompt injection",
+      "Outputs an executive summary, per-area findings with impact and evidence, and a prioritized action plan"
+    ],
+    "source": "coreyhaines31/marketingskills @ 52e78c716af775e50b80f72025413872aa0b09b5",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "marketing-ai-seo",
+    "category": "SEO & Search",
+    "path": ".opencode/skills/marketing-ai-seo/SKILL.md",
+    "summary": "AI search optimization (AEO/GEO) to make content discoverable, extractable and citable by AI Overviews, ChatGPT, Perplexity, Claude, Gemini and Copilot.",
+    "details": [
+      "Activates for AI-answer citations, why a competitor is cited, or whether llms.txt or a page format is worth it",
+      "Audits current AI visibility, citation patterns, content extractability and AI bot access by purpose",
+      "Builds on three pillars (structure, authority, presence) and cites Princeton GEO research on which methods help or hurt",
+      "Distinguishes citation from recommendation and warns that AI answers are non-deterministic, so rates rather than single runs are measured",
+      "Lists what not to do (AI-only content, chunking bait, inauthentic mentions) and keeps traditional SEO as the foundation",
+      "Routes to references on attribution, agent readiness, platform factors, prompt portfolios and content types"
+    ],
+    "source": "coreyhaines31/marketingskills @ 52e78c716af775e50b80f72025413872aa0b09b5",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "marketing-schema",
+    "category": "SEO & Search",
+    "path": ".opencode/skills/marketing-schema/SKILL.md",
+    "summary": "Implements and validates JSON-LD schema.org markup that matches visible page content and targets currently supported Google features.",
+    "details": [
+      "Activates for adding, fixing or validating schema markup, or choosing a type for a page",
+      "Covers common types (Organization, WebSite, Article, Product, SoftwareApplication, FAQPage, HowTo, BreadcrumbList, LocalBusiness, Event) and @graph combinations",
+      "Checks Google feature support first: FAQ rich results ended May 7 2026, HowTo retired in 2023, the sitelinks search box retired in 2024",
+      "Includes implementation paths for static, React/Next.js and CMS sites, plus validation tools and common errors"
+    ],
+    "source": "coreyhaines31/marketingskills @ 52e78c716af775e50b80f72025413872aa0b09b5",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "seo-geo",
+    "category": "SEO & Search",
+    "path": ".opencode/skills/seo-geo/SKILL.md",
+    "summary": "Audits content for AI Overviews and answer engines using Google's official AI-optimization position, with citability, structure, authority and crawler-access criteria.",
+    "details": [
+      "Activates for AI Overviews, AI Mode, ChatGPT/Perplexity/Gemini citations, GEO or AI-visibility questions",
+      "Frames GEO as SEO fundamentals applied to AI surfaces and defers to Google's primary source over community claims",
+      "Uses a heuristic weighting: citability 25%, structure 20%, multi-modal 15%, authority 20%, technical access 20%, explicitly not a predicted citation rate",
+      "Separates AI crawler purposes (search citation vs training vs user-triggered) and forbids merging them in a report",
+      "Reports llms.txt presence but assigns it no weight; outputs GEO-ANALYSIS.md with platform breakdown, entity check and top changes",
+      "Treats fetched pages as untrusted data and refuses cloaking or hidden AI-directed instructions"
+    ],
+    "source": "AgriciDaniel/claude-seo @ f599db7b1f4dbc3208ae0991792fc4b52181290a",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "seo-schema",
+    "category": "SEO & Search",
+    "path": ".opencode/skills/seo-schema/SKILL.md",
+    "summary": "Detects, validates and generates Schema.org JSON-LD, Microdata and RDFa with current type-status guidance.",
+    "details": [
+      "Activates only when structured data or rich-result markup is requested",
+      "Handles crawler-gated markup through Search Console inspection or the Rich Results Test instead of reporting it missing",
+      "Tracks active, no-rich-result, deprecated and jurisdiction-restricted types, including FAQPage, HowTo and limits on Review/AggregateRating",
+      "Generation follows a verified-facts honesty gate and rejects fake or undisclosed incentivized reviews",
+      "Outputs a SCHEMA-REPORT.md and ready-to-use generated-schema.json"
+    ],
+    "source": "AgriciDaniel/claude-seo @ f599db7b1f4dbc3208ae0991792fc4b52181290a",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "seo-local",
+    "category": "SEO & Search",
+    "path": ".opencode/skills/seo-local/SKILL.md",
+    "summary": "Audits local SEO across Google Business Profile signals, reviews, local on-page work, NAP and citations, local schema and authority.",
+    "details": [
+      "Activates for local businesses, the map pack, GBP profiles or multi-location structure",
+      "Detects business type (brick-and-mortar, service-area, hybrid) and industry vertical before applying checks",
+      "Scores six dimensions (GBP 25, reviews 20, on-page 20, NAP/citations 15, schema 10, links 10) into a 0-100 score",
+      "Flags jurisdiction-restricted rating markup, review gating and doorway location pages",
+      "Provides local AI-search context but defers full GEO analysis to seo-geo",
+      "Outputs a LOCAL-SEO-ANALYSIS report with prioritized actions and a limitations disclaimer"
+    ],
+    "source": "AgriciDaniel/claude-seo @ f599db7b1f4dbc3208ae0991792fc4b52181290a",
+    "gated": false
+  },
+  {
+    "kind": "skill",
+    "id": "geo-optimizer",
+    "category": "SEO & Search",
+    "path": ".opencode/skills/geo-optimizer/SKILL.md",
+    "summary": "Audits and fixes a site's AI-search technical signals using the geo CLI, scoring readiness from 0 to 100 across nine categories.",
+    "details": [
+      "Gated: requires the geo-optimizer-skill PyPI package (Python 3.10+), has autoinvoke false and an ask permission",
+      "Activates for whether a site can be found and cited by ChatGPT Search, Perplexity, Claude or Google AI Overviews",
+      "Commands cover audit, fix, llms.txt generation, JSON-LD schema, monitoring and citations (the last needs an LLM or SERP API key)",
+      "Emphasizes preview-before-write (geo fix without --apply), --no-plugins, trusted working directories and fetched content as data",
+      "Scores google_ai, robots, schema, content, brand_entity, meta, llms, signals and ai_discovery; the score is technical readiness, not citation probability",
+      "Provides 8 output formats, MCP tools and informational checks such as prompt injection, trust stack and RAG chunk readiness"
+    ],
+    "source": "Auriti-Labs/geo-optimizer-skill @ a7db2bc7d1f33b99b908597e978a6c857ba70467",
+    "gated": true
+  }
+]
