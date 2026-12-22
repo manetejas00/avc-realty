@@ -1,0 +1,24 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // Project-level configuration for the multi-agent website development system.
+  // Global MCP settings in ~/.config/opencode/opencode.json are preserved.
+  "default_agent": "website-cto",
+  "experimental": {
+    "todo": true,
+    "subagent_depth": 2
+  },
+  "permissions": [
+    { "action": "read", "resource": "*.env", "effect": "ask" },
+    { "action": "read", "resource": "*.env.*", "effect": "ask" },
+    { "action": "read", "resource": "*.env.example", "effect": "allow" },
+    { "action": "subagent", "resource": "*", "effect": "allow" },
+    { "action": "skill", "resource": "*", "effect": "allow" },
+    // Gated skills: explicit approval before loading.
+    { "action": "skill", "resource": "webapp-testing", "effect": "ask" },
+    { "action": "skill", "resource": "playwright-cli", "effect": "ask" },
+    { "action": "skill", "resource": "geo-optimizer", "effect": "ask" }
+  ],
+  "watcher": {
+    "ignore": ["docs/research/raw/**", "*.log"]
+  }
+}
