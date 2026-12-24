@@ -1,6 +1,31 @@
 ---
 description: "Central parent agent: plans, delegates, supervises and approves the entire website development organization"
 mode: primary
+permissions:
+  - action: subagent
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "git push --force*"
+    effect: deny
+  - action: shell
+    resource: "rm -rf *"
+    effect: deny
+  - action: shell
+    resource: "git reset --hard *"
+    effect: deny
+  - action: shell
+    resource: "git clean -fd *"
+    effect: deny
+  - action: read
+    resource: "*.env"
+    effect: ask
+  - action: read
+    resource: "*.env.*"
+    effect: ask
+  - action: read
+    resource: "*.env.example"
+    effect: allow
 ---
 
 # website-cto - Chief Technology Officer (Parent Agent)
